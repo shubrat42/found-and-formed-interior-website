@@ -1,0 +1,94 @@
+{
+  "title": "FoundFormed",
+  "description": "Welcome to FoundFormed",
+  "height": 900,
+  "text": "Get Template\n\nFOUND\n\nFORMED\n\nMENU\n\nCLOSE\n\nAbout\nProjects\nNews\nContact\n\nGermany\n\nLeipziger Pl. 12, 10117 \n\nBerlin, Germany\n\n1 (416) 903.8897\n\nSweden\n\nLeipziger Pl. 12, 10117 \n\nBerlin, Germany\n\n1 (416) 903.8897\n\nSubscribe to Our Newsletter\n\nSubmit\n\nAll Rights Reserved ©2024 Found + Formed \n\nTemplate by VISUVIUM\n\nContact\n\nReady To Transform \nYour Spaces?\nSubmit\n\nGet In Touch\n\nstudio@foundformed.com\n\n+49 8786 2018 694\n\nSocials\n\nLinkedIn\n\nInstagram\n\nX\n\nView Project\nView More",
+  "images": [],
+  "links": [
+    {
+      "href": "https://buy.polar.sh/polar_cl_p5g2HA7V9drZXkHDP8jlwtNWmSdjgoDL4597y2Hu146",
+      "text": "Get Template"
+    },
+    {
+      "href": "./",
+      "text": "FOUNDFORMED"
+    },
+    {
+      "href": "./about",
+      "text": "About"
+    },
+    {
+      "href": "./projects",
+      "text": "Projects"
+    },
+    {
+      "href": "./news",
+      "text": "News"
+    },
+    {
+      "href": "./contact",
+      "text": "Contact"
+    },
+    {
+      "href": "mailto:studio@foundformed.com",
+      "text": "studio@foundformed.com"
+    },
+    {
+      "href": "tel:+4987862018694",
+      "text": "+49 8786 2018 694"
+    },
+    {
+      "href": "https://linkedin.com",
+      "text": "LinkedIn"
+    },
+    {
+      "href": "https://instagram.com/visuvium",
+      "text": "Instagram"
+    },
+    {
+      "href": "https://x.com/visuvium",
+      "text": "X"
+    },
+    {
+      "href": "https://www.framer.com",
+      "text": ""
+    }
+  ],
+  "headings": [
+    {
+      "tag": "H2",
+      "text": "About",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "size": "64px",
+      "weight": "300"
+    },
+    {
+      "tag": "H2",
+      "text": "Projects",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "size": "64px",
+      "weight": "300"
+    },
+    {
+      "tag": "H2",
+      "text": "News",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "size": "64px",
+      "weight": "300"
+    },
+    {
+      "tag": "H2",
+      "text": "Contact",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "size": "64px",
+      "weight": "300"
+    },
+    {
+      "tag": "H2",
+      "text": "Ready To Transform Your Spaces?",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "size": "64px",
+      "weight": "300"
+    }
+  ]
+}

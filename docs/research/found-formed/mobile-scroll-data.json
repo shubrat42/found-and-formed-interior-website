@@ -1,0 +1,1481 @@
+{
+  "named": [
+    {
+      "name": "Mobile - Hide",
+      "tag": "NAV",
+      "top": 13854,
+      "height": 1,
+      "width": 390,
+      "text": "F F MENU CLOSE About Projects News Contact Germany Leipziger Pl. 12, 10117 Berlin, Germany"
+    },
+    {
+      "name": "Navigation",
+      "tag": "NAV",
+      "top": 13763,
+      "height": 25,
+      "width": 330,
+      "text": "F F MENU CLOSE"
+    },
+    {
+      "name": "Title",
+      "tag": "A",
+      "top": 13763,
+      "height": 25,
+      "width": 59,
+      "text": "F F"
+    },
+    {
+      "name": "Plus",
+      "tag": "DIV",
+      "top": 13767,
+      "height": 17,
+      "width": 17,
+      "text": ""
+    },
+    {
+      "name": "Variant 1",
+      "tag": "DIV",
+      "top": 13764,
+      "height": 23,
+      "width": 92,
+      "text": "MENU CLOSE"
+    },
+    {
+      "name": "Plus",
+      "tag": "DIV",
+      "top": 13767,
+      "height": 17,
+      "width": 17,
+      "text": ""
+    },
+    {
+      "name": "Dropdown Menu",
+      "tag": "DIV",
+      "top": 13617,
+      "height": 210,
+      "width": 390,
+      "text": "About Projects News Contact Germany Leipziger Pl. 12, 10117 Berlin, Germany 1 (416) 903.88"
+    },
+    {
+      "name": "Top Container",
+      "tag": "DIV",
+      "top": 13797,
+      "height": 312,
+      "width": 330,
+      "text": "About Projects News Contact Germany Leipziger Pl. 12, 10117 Berlin, Germany 1 (416) 903.88"
+    },
+    {
+      "name": "Left Container",
+      "tag": "DIV",
+      "top": 13797,
+      "height": 312,
+      "width": 179,
+      "text": "About Projects News Contact"
+    },
+    {
+      "name": "Variant 1",
+      "tag": "A",
+      "top": 13797,
+      "height": 78,
+      "width": 135,
+      "text": "About"
+    },
+    {
+      "name": "Variant 1",
+      "tag": "A",
+      "top": 13875,
+      "height": 78,
+      "width": 179,
+      "text": "Projects"
+    },
+    {
+      "name": "Variant 1",
+      "tag": "A",
+      "top": 13953,
+      "height": 78,
+      "width": 118,
+      "text": "News"
+    },
+    {
+      "name": "Variant 1",
+      "tag": "A",
+      "top": 14031,
+      "height": 78,
+      "width": 178,
+      "text": "Contact"
+    },
+    {
+      "name": "Right Container",
+      "tag": "DIV",
+      "top": 13953,
+      "height": 0,
+      "width": 560,
+      "text": "Germany Leipziger Pl. 12, 10117 Berlin, Germany 1 (416) 903.8897 Sweden Leipziger Pl. 12, "
+    },
+    {
+      "name": "Contact Container",
+      "tag": "DIV",
+      "top": 13953,
+      "height": 0,
+      "width": 560,
+      "text": "Germany Leipziger Pl. 12, 10117 Berlin, Germany 1 (416) 903.8897 Sweden Leipziger Pl. 12, "
+    },
+    {
+      "name": "Address",
+      "tag": "DIV",
+      "top": 13953,
+      "height": 79,
+      "width": 560,
+      "text": "Germany Leipziger Pl. 12, 10117 Berlin, Germany 1 (416) 903.8897 Sweden Leipziger Pl. 12, "
+    },
+    {
+      "name": "First Address",
+      "tag": "DIV",
+      "top": 13953,
+      "height": 79,
+      "width": 270,
+      "text": "Germany Leipziger Pl. 12, 10117 Berlin, Germany 1 (416) 903.8897"
+    },
+    {
+      "name": "Second Address",
+      "tag": "DIV",
+      "top": 13953,
+      "height": 79,
+      "width": 270,
+      "text": "Sweden Leipziger Pl. 12, 10117 Berlin, Germany 1 (416) 903.8897"
+    },
+    {
+      "name": "Form Container",
+      "tag": "DIV",
+      "top": 14032,
+      "height": 84,
+      "width": 560,
+      "text": "Subscribe to Our Newsletter Submit"
+    },
+    {
+      "name": "Form",
+      "tag": "DIV",
+      "top": 14032,
+      "height": 84,
+      "width": 560,
+      "text": "Subscribe to Our Newsletter Submit"
+    },
+    {
+      "name": "Form Input",
+      "tag": "DIV",
+      "top": 14067,
+      "height": 48,
+      "width": 560,
+      "text": "Submit"
+    },
+    {
+      "name": "Default - Light",
+      "tag": "BUTTON",
+      "top": 14071,
+      "height": 40,
+      "width": 113,
+      "text": "Submit"
+    },
+    {
+      "name": "Title",
+      "tag": "DIV",
+      "top": 14082,
+      "height": 19,
+      "width": 52,
+      "text": "Submit"
+    },
+    {
+      "name": "Bottom Container",
+      "tag": "DIV",
+      "top": 14109,
+      "height": 16,
+      "width": 330,
+      "text": "All Rights Reserved ©2024 Found + Formed Template by VISUVIUM"
+    },
+    {
+      "name": "Title",
+      "tag": "DIV",
+      "top": 14109,
+      "height": 16,
+      "width": 124,
+      "text": "Template by VISUVIUM"
+    },
+    {
+      "name": "Hero",
+      "tag": "HEADER",
+      "top": 13854,
+      "height": 844,
+      "width": 390,
+      "text": "LIVING FUNCTION Crafting interiors that blend serenity and style, Found + Formed brings th"
+    },
+    {
+      "name": "Hero Title",
+      "tag": "DIV",
+      "top": 14104,
+      "height": 344,
+      "width": 330,
+      "text": "LIVING FUNCTION"
+    },
+    {
+      "name": "Living",
+      "tag": "DIV",
+      "top": 14104,
+      "height": 111,
+      "width": 330,
+      "text": "LIVING"
+    },
+    {
+      "name": "Plus",
+      "tag": "DIV",
+      "top": 14225,
+      "height": 102,
+      "width": 330,
+      "text": ""
+    },
+    {
+      "name": "Plus Icon",
+      "tag": "DIV",
+      "top": 14242,
+      "height": 68,
+      "width": 67,
+      "text": ""
+    },
+    {
+      "name": "Plus",
+      "tag": "DIV",
+      "top": 14242,
+      "height": 68,
+      "width": 67,
+      "text": ""
+    },
+    {
+      "name": "Function",
+      "tag": "DIV",
+      "top": 14337,
+      "height": 111,
+      "width": 330,
+      "text": "FUNCTION"
+    },
+    {
+      "name": "Bottom Text",
+      "tag": "DIV",
+      "top": 14567,
+      "height": 101,
+      "width": 332,
+      "text": "Crafting interiors that blend serenity and style, Found + Formed brings thoughtful design "
+    },
+    {
+      "name": "Variant 1",
+      "tag": "A",
+      "top": 14649,
+      "height": 19,
+      "width": 153,
+      "text": "Explore Our Vision"
+    },
+    {
+      "name": "Title",
+      "tag": "DIV",
+      "top": 14651,
+      "height": 16,
+      "width": 109,
+      "text": "Explore Our Vision"
+    },
+    {
+      "name": "BG",
+      "tag": "DIV",
+      "top": 13854,
+      "height": 844,
+      "width": 390,
+      "text": ""
+    },
+    {
+      "name": "Background",
+      "tag": "DIV",
+      "top": 13854,
+      "height": 844,
+      "width": 390,
+      "text": ""
+    },
+    {
+      "name": "Gradient",
+      "tag": "DIV",
+      "top": 13854,
+      "height": 844,
+      "width": 390,
+      "text": ""
+    },
+    {
+      "name": "About",
+      "tag": "SECTION",
+      "top": 844,
+      "height": 1339,
+      "width": 390,
+      "text": "About Us Where Spaces Breathe, and Design Resonates At Found + Formed, we believe that eve"
+    },
+    {
+      "name": "Container",
+      "tag": "DIV",
+      "top": 944,
+      "height": 1139,
+      "width": 330,
+      "text": "About Us Where Spaces Breathe, and Design Resonates At Found + Formed, we believe that eve"
+    },
+    {
+      "name": "Top Container",
+      "tag": "DIV",
+      "top": 944,
+      "height": 309,
+      "width": 330,
+      "text": "About Us Where Spaces Breathe, and Design Resonates"
+    },
+    {
+      "name": "Bottom Container",
+      "tag": "DIV",
+      "top": 1263,
+      "height": 820,
+      "width": 330,
+      "text": "At Found + Formed, we believe that every space should tell a story. With a dedication to c"
+    },
+    {
+      "name": "Image",
+      "tag": "DIV",
+      "top": 1583,
+      "height": 500,
+      "width": 330,
+      "text": ""
+    },
+    {
+      "name": "Text",
+      "tag": "DIV",
+      "top": 1263,
+      "height": 220,
+      "width": 330,
+      "text": "At Found + Formed, we believe that every space should tell a story. With a dedication to c"
+    },
+    {
+      "name": "Variant 2",
+      "tag": "A",
+      "top": 1464,
+      "height": 19,
+      "width": 135,
+      "text": "Meet Our Team"
+    },
+    {
+      "name": "Title",
+      "tag": "DIV",
+      "top": 1466,
+      "height": 16,
+      "width": 91,
+      "text": "Meet Our Team"
+    },
+    {
+      "name": "Projects",
+      "tag": "SECTION",
+      "top": 2183,
+      "height": 1872,
+      "width": 390,
+      "text": "Through Our Refined Design Approach. A Collection of Spaces Transformed"
+    },
+    {
+      "name": "Project Images",
+      "tag": "DIV",
+      "top": 3061,
+      "height": 844,
+      "width": 390,
+      "text": "Through Our Refined Design Approach. A Collection of Spaces Transformed"
+    },
+    {
+      "name": "trigger-images",
+      "tag": "DIV",
+      "top": 2183,
+      "height": 1005,
+      "width": 183,
+      "text": ""
+    },
+    {
+      "name": "trigger-text",
+      "tag": "DIV",
+      "top": 2762,
+      "height": 595,
+      "width": 207,
+      "text": ""
+    },
+    {
+      "name": "Project 1",
+      "tag": "SECTION",
+      "top": 13854,
+      "height": 844,
+      "width": 390,
+      "text": "01 Sanur House Industrial House In The Middle Of The Tropical Island"
+    },
+    {
+      "name": "Number",
+      "tag": "DIV",
+      "top": 13954,
+      "height": 59,
+      "width": 330,
+      "text": "01"
+    },
+    {
+      "name": "Text",
+      "tag": "DIV",
+      "top": 14263,
+      "height": 122,
+      "width": 330,
+      "text": "Sanur House Industrial House In The Middle Of The Tropical Island"
+    },
+    {
+      "name": "Description",
+      "tag": "DIV",
+      "top": 14347,
+      "height": 38,
+      "width": 330,
+      "text": "Industrial House In The Middle Of The Tropical Island"
+    },
+    {
+      "name": "Overlay",
+      "tag": "DIV",
+      "top": 13854,
+      "height": 844,
+      "width": 390,
+      "text": ""
+    },
+    {
+      "name": "Project",
+      "tag": "DIV",
+      "top": 13801,
+      "height": 1030,
+      "width": 476,
+      "text": ""
+    },
+    {
+      "name": "Project 2",
+      "tag": "SECTION",
+      "top": 13854,
+      "height": 844,
+      "width": 390,
+      "text": "02 Villa Cavaleri Luxurious Retreat in the Middle of Winery Field"
+    },
+    {
+      "name": "Number",
+      "tag": "DIV",
+      "top": 13954,
+      "height": 59,
+      "width": 330,
+      "text": "02"
+    },
+    {
+      "name": "Text",
+      "tag": "DIV",
+      "top": 14263,
+      "height": 122,
+      "width": 330,
+      "text": "Villa Cavaleri Luxurious Retreat in the Middle of Winery Field"
+    },
+    {
+      "name": "Desription",
+      "tag": "DIV",
+      "top": 14347,
+      "height": 38,
+      "width": 330,
+      "text": "Luxurious Retreat in the Middle of Winery Field"
+    },
+    {
+      "name": "Overlay",
+      "tag": "DIV",
+      "top": 13854,
+      "height": 844,
+      "width": 390,
+      "text": ""
+    },
+    {
+      "name": "Project",
+      "tag": "DIV",
+      "top": 13801,
+      "height": 1030,
+      "width": 476,
+      "text": ""
+    },
+    {
+      "name": "Project 3",
+      "tag": "SECTION",
+      "top": 13854,
+      "height": 844,
+      "width": 390,
+      "text": "03 Lake Estate A Tranquil Lakeside Escape"
+    },
+    {
+      "name": "Number",
+      "tag": "DIV",
+      "top": 13954,
+      "height": 59,
+      "width": 330,
+      "text": "03"
+    },
+    {
+      "name": "Text",
+      "tag": "DIV",
+      "top": 14263,
+      "height": 103,
+      "width": 330,
+      "text": "Lake Estate A Tranquil Lakeside Escape"
+    },
+    {
+      "name": "Description",
+      "tag": "DIV",
+      "top": 14347,
+      "height": 19,
+      "width": 330,
+      "text": "A Tranquil Lakeside Escape"
+    },
+    {
+      "name": "Overlay",
+      "tag": "DIV",
+      "top": 13854,
+      "height": 844,
+      "width": 390,
+      "text": ""
+    },
+    {
+      "name": "Project",
+      "tag": "DIV",
+      "top": 13801,
+      "height": 1030,
+      "width": 476,
+      "text": ""
+    },
+    {
+      "name": "Services",
+      "tag": "SECTION",
+      "top": 6587,
+      "height": 2792,
+      "width": 390,
+      "text": "What We Do From initial concept to final touches, Found + Formed offers a range of service"
+    },
+    {
+      "name": "Top Container",
+      "tag": "DIV",
+      "top": 6657,
+      "height": 208,
+      "width": 330,
+      "text": "What We Do From initial concept to final touches, Found + Formed offers a range of service"
+    },
+    {
+      "name": "Title",
+      "tag": "DIV",
+      "top": 6657,
+      "height": 59,
+      "width": 330,
+      "text": "What We Do"
+    },
+    {
+      "name": "Description",
+      "tag": "DIV",
+      "top": 6756,
+      "height": 109,
+      "width": 330,
+      "text": "From initial concept to final touches, Found + Formed offers a range of services designed "
+    },
+    {
+      "name": "Mobile 4",
+      "tag": "DIV",
+      "top": 8557,
+      "height": 672,
+      "width": 330,
+      "text": "01 Interior Design 02 Architecture 03 Project Management 04 Furniture Design"
+    },
+    {
+      "name": "Services Trigger 1",
+      "tag": "DIV",
+      "top": 7748,
+      "height": 337,
+      "width": 390,
+      "text": ""
+    },
+    {
+      "name": "Services Trigger 3",
+      "tag": "DIV",
+      "top": 8651,
+      "height": 337,
+      "width": 390,
+      "text": ""
+    },
+    {
+      "name": "Services Trigger 2",
+      "tag": "DIV",
+      "top": 8199,
+      "height": 337,
+      "width": 390,
+      "text": ""
+    },
+    {
+      "name": "News",
+      "tag": "SECTION",
+      "top": 9379,
+      "height": 2044,
+      "width": 390,
+      "text": "News View All Studio | Apr 2, 2024 Meet Anthoni: The Visionary Behind Found + Formed Award"
+    },
+    {
+      "name": "Top Container",
+      "tag": "DIV",
+      "top": 9479,
+      "height": 108,
+      "width": 330,
+      "text": "News View All"
+    },
+    {
+      "name": "Variant 2",
+      "tag": "A",
+      "top": 9548,
+      "height": 19,
+      "width": 90,
+      "text": "View All"
+    },
+    {
+      "name": "Title",
+      "tag": "DIV",
+      "top": 9550,
+      "height": 16,
+      "width": 46,
+      "text": "View All"
+    },
+    {
+      "name": "Image",
+      "tag": "DIV",
+      "top": 9687,
+      "height": 438,
+      "width": 330,
+      "text": ""
+    },
+    {
+      "name": "Text",
+      "tag": "DIV",
+      "top": 10145,
+      "height": 58,
+      "width": 330,
+      "text": "Studio | Apr 2, 2024 Meet Anthoni: The Visionary Behind Found + Formed"
+    },
+    {
+      "name": "Details",
+      "tag": "DIV",
+      "top": 10145,
+      "height": 14,
+      "width": 330,
+      "text": "Studio | Apr 2, 2024"
+    },
+    {
+      "name": "Category",
+      "tag": "DIV",
+      "top": 10145,
+      "height": 14,
+      "width": 36,
+      "text": "Studio"
+    },
+    {
+      "name": "Div",
+      "tag": "DIV",
+      "top": 10145,
+      "height": 14,
+      "width": 3,
+      "text": "|"
+    },
+    {
+      "name": "Date",
+      "tag": "DIV",
+      "top": 10145,
+      "height": 14,
+      "width": 64,
+      "text": "Apr 2, 2024"
+    },
+    {
+      "name": "Title",
+      "tag": "DIV",
+      "top": 10164,
+      "height": 38,
+      "width": 330,
+      "text": "Meet Anthoni: The Visionary Behind Found + Formed"
+    },
+    {
+      "name": "Image",
+      "tag": "DIV",
+      "top": 10273,
+      "height": 495,
+      "width": 330,
+      "text": ""
+    },
+    {
+      "name": "Text",
+      "tag": "DIV",
+      "top": 10788,
+      "height": 58,
+      "width": 330,
+      "text": "Award | Jan 5, 2024 Found + Formed Nominated as Top 3 Architecture Bureau in Germany"
+    },
+    {
+      "name": "Details",
+      "tag": "DIV",
+      "top": 10788,
+      "height": 14,
+      "width": 330,
+      "text": "Award | Jan 5, 2024"
+    },
+    {
+      "name": "Category",
+      "tag": "DIV",
+      "top": 10788,
+      "height": 14,
+      "width": 34,
+      "text": "Award"
+    },
+    {
+      "name": "Div",
+      "tag": "DIV",
+      "top": 10788,
+      "height": 14,
+      "width": 3,
+      "text": "|"
+    },
+    {
+      "name": "Date",
+      "tag": "DIV",
+      "top": 10788,
+      "height": 14,
+      "width": 64,
+      "text": "Jan 5, 2024"
+    },
+    {
+      "name": "Title",
+      "tag": "DIV",
+      "top": 10807,
+      "height": 38,
+      "width": 330,
+      "text": "Found + Formed Nominated as Top 3 Architecture Bureau in Germany"
+    },
+    {
+      "name": "Image",
+      "tag": "DIV",
+      "top": 10915,
+      "height": 330,
+      "width": 330,
+      "text": ""
+    },
+    {
+      "name": "Text",
+      "tag": "DIV",
+      "top": 11265,
+      "height": 58,
+      "width": 330,
+      "text": "News | Dec 23, 2023 Latest Commercial Design by Found + Formed"
+    },
+    {
+      "name": "Details",
+      "tag": "DIV",
+      "top": 11265,
+      "height": 14,
+      "width": 330,
+      "text": "News | Dec 23, 2023"
+    },
+    {
+      "name": "Category",
+      "tag": "DIV",
+      "top": 11265,
+      "height": 14,
+      "width": 30,
+      "text": "News"
+    },
+    {
+      "name": "Div",
+      "tag": "DIV",
+      "top": 11265,
+      "height": 14,
+      "width": 3,
+      "text": "|"
+    },
+    {
+      "name": "Date",
+      "tag": "DIV",
+      "top": 11265,
+      "height": 14,
+      "width": 73,
+      "text": "Dec 23, 2023"
+    },
+    {
+      "name": "Title",
+      "tag": "DIV",
+      "top": 11285,
+      "height": 38,
+      "width": 330,
+      "text": "Latest Commercial Design by Found + Formed"
+    },
+    {
+      "name": "Get In Touch",
+      "tag": "SECTION",
+      "top": 11423,
+      "height": 2431,
+      "width": 390,
+      "text": "Into Reality Get In Touch Visions Transforming"
+    },
+    {
+      "name": "Text Containers",
+      "tag": "DIV",
+      "top": 13010,
+      "height": 844,
+      "width": 390,
+      "text": "Into Reality Get In Touch Visions Transforming"
+    },
+    {
+      "name": "Bottom Container",
+      "tag": "DIV",
+      "top": 13434,
+      "height": 68,
+      "width": 333,
+      "text": "Into Reality Get In Touch"
+    },
+    {
+      "name": "Variant 2",
+      "tag": "A",
+      "top": 13527,
+      "height": 19,
+      "width": 119,
+      "text": "Get In Touch"
+    },
+    {
+      "name": "Title",
+      "tag": "DIV",
+      "top": 13529,
+      "height": 16,
+      "width": 75,
+      "text": "Get In Touch"
+    },
+    {
+      "name": "Middle Container",
+      "tag": "DIV",
+      "top": 13352,
+      "height": 68,
+      "width": 333,
+      "text": "Visions"
+    },
+    {
+      "name": "Phone",
+      "tag": "FOOTER",
+      "top": 13854,
+      "height": 844,
+      "width": 390,
+      "text": "About Projects News Contact Subscribe to Our Newsletter Submit FOUND + FORMED All Rights R"
+    },
+    {
+      "name": "Top Container",
+      "tag": "DIV",
+      "top": 13884,
+      "height": 627,
+      "width": 330,
+      "text": "About Projects News Contact Subscribe to Our Newsletter Submit"
+    },
+    {
+      "name": "Menu",
+      "tag": "DIV",
+      "top": 13884,
+      "height": 260,
+      "width": 330,
+      "text": "About Projects News Contact"
+    },
+    {
+      "name": "Variant 1",
+      "tag": "A",
+      "top": 13884,
+      "height": 58,
+      "width": 135,
+      "text": "About"
+    },
+    {
+      "name": "Variant 1",
+      "tag": "A",
+      "top": 13952,
+      "height": 58,
+      "width": 179,
+      "text": "Projects"
+    },
+    {
+      "name": "Variant 1",
+      "tag": "A",
+      "top": 14019,
+      "height": 58,
+      "width": 118,
+      "text": "News"
+    },
+    {
+      "name": "Variant 1",
+      "tag": "A",
+      "top": 14087,
+      "height": 58,
+      "width": 178,
+      "text": "Contact"
+    },
+    {
+      "name": "Contact",
+      "tag": "DIV",
+      "top": 14382,
+      "height": 130,
+      "width": 330,
+      "text": "Subscribe to Our Newsletter Submit"
+    },
+    {
+      "name": "Bottom Container",
+      "tag": "DIV",
+      "top": 14382,
+      "height": 130,
+      "width": 330,
+      "text": "Subscribe to Our Newsletter Submit"
+    },
+    {
+      "name": "Form",
+      "tag": "DIV",
+      "top": 14382,
+      "height": 130,
+      "width": 330,
+      "text": "Subscribe to Our Newsletter Submit"
+    },
+    {
+      "name": "Default - Light",
+      "tag": "BUTTON",
+      "top": 14471,
+      "height": 40,
+      "width": 116,
+      "text": "Submit"
+    },
+    {
+      "name": "Title",
+      "tag": "DIV",
+      "top": 14482,
+      "height": 19,
+      "width": 52,
+      "text": "Submit"
+    },
+    {
+      "name": "Bottom Container",
+      "tag": "DIV",
+      "top": 14567,
+      "height": 101,
+      "width": 330,
+      "text": "FOUND + FORMED All Rights Reserved ©2024 Found + Formed Template by VISUVIUM"
+    },
+    {
+      "name": "Details",
+      "tag": "DIV",
+      "top": 14634,
+      "height": 34,
+      "width": 330,
+      "text": "All Rights Reserved ©2024 Found + Formed Template by VISUVIUM"
+    },
+    {
+      "name": "Title",
+      "tag": "DIV",
+      "top": 14654,
+      "height": 14,
+      "width": 124,
+      "text": "Template by VISUVIUM"
+    },
+    {
+      "name": "Variant 1",
+      "tag": "DIV",
+      "top": 13863,
+      "height": 22,
+      "width": 138,
+      "text": "View Project View More"
+    },
+    {
+      "name": "Plus",
+      "tag": "DIV",
+      "top": 13863,
+      "height": 22,
+      "width": 22,
+      "text": ""
+    },
+    {
+      "name": "View Project",
+      "tag": "DIV",
+      "top": 13863,
+      "height": 22,
+      "width": 104,
+      "text": "View Project"
+    },
+    {
+      "name": "View More",
+      "tag": "DIV",
+      "top": 13863,
+      "height": 22,
+      "width": 104,
+      "text": "View More"
+    },
+    {
+      "name": "Light",
+      "tag": "DIV",
+      "top": 14642,
+      "height": 36,
+      "width": 142,
+      "text": ""
+    },
+    {
+      "name": "madeinframer",
+      "tag": "DIV",
+      "top": 14652,
+      "height": 16,
+      "width": 11,
+      "text": ""
+    }
+  ],
+  "links": [
+    {
+      "text": "F F",
+      "href": "./",
+      "top": 13763,
+      "aria": null
+    },
+    {
+      "text": "About",
+      "href": "./about",
+      "top": 13797,
+      "aria": null
+    },
+    {
+      "text": "Projects",
+      "href": "./projects",
+      "top": 13875,
+      "aria": null
+    },
+    {
+      "text": "News",
+      "href": "./news",
+      "top": 13953,
+      "aria": null
+    },
+    {
+      "text": "Contact",
+      "href": "./contact",
+      "top": 14031,
+      "aria": null
+    },
+    {
+      "text": "Explore Our Vision",
+      "href": null,
+      "top": 14649,
+      "aria": null
+    },
+    {
+      "text": "Meet Our Team",
+      "href": "./about",
+      "top": 1464,
+      "aria": null
+    },
+    {
+      "text": "01 Sanur House Industrial House In The Middle Of The Tropical Island",
+      "href": "./projects/sanur-house",
+      "top": 13854,
+      "aria": null
+    },
+    {
+      "text": "02 Villa Cavaleri Luxurious Retreat in the Middle of Winery Field",
+      "href": "./projects/villa-cavaleri",
+      "top": 13854,
+      "aria": null
+    },
+    {
+      "text": "03 Lake Estate A Tranquil Lakeside Escape",
+      "href": "./projects/lake-estate",
+      "top": 13854,
+      "aria": null
+    },
+    {
+      "text": "View All",
+      "href": "./news",
+      "top": 9548,
+      "aria": null
+    },
+    {
+      "text": "Studio | Apr 2, 2024 Meet Anthoni: The Visionary Behind Found + Formed",
+      "href": "./news/meet-anthoni-the-visionary-behind-found-formed",
+      "top": 9687,
+      "aria": null
+    },
+    {
+      "text": "Award | Jan 5, 2024 Found + Formed Nominated as Top 3 Architecture Bureau in Germany",
+      "href": "./news/top-3-architecture-bureau-in-germany",
+      "top": 10273,
+      "aria": null
+    },
+    {
+      "text": "News | Dec 23, 2023 Latest Commercial Design by Found + Formed",
+      "href": "./news/latest-commercial-design-by-found-formed",
+      "top": 10915,
+      "aria": null
+    },
+    {
+      "text": "Get In Touch",
+      "href": "./contact",
+      "top": 13527,
+      "aria": null
+    },
+    {
+      "text": "About",
+      "href": "./about",
+      "top": 13884,
+      "aria": null
+    },
+    {
+      "text": "Projects",
+      "href": "./projects",
+      "top": 13952,
+      "aria": null
+    },
+    {
+      "text": "News",
+      "href": "./news",
+      "top": 14019,
+      "aria": null
+    },
+    {
+      "text": "Contact",
+      "href": "./contact",
+      "top": 14087,
+      "aria": null
+    },
+    {
+      "text": "",
+      "href": "https://www.framer.com",
+      "top": 14642,
+      "aria": null
+    }
+  ],
+  "images": [
+    {
+      "src": "https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=512",
+      "srcset": "https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=512 512w,https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=1024 1024w,https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=2048 2048w,https://frameruse",
+      "alt": "",
+      "top": 13643,
+      "left": -97,
+      "w": 585,
+      "h": 1266,
+      "radius": "0px",
+      "fit": "cover"
+    },
+    {
+      "src": "https://framerusercontent.com/images/ReJwRbXJwTFxetSzciMpxrBfK8A.jpeg?scale-down-to=512",
+      "srcset": "https://framerusercontent.com/images/ReJwRbXJwTFxetSzciMpxrBfK8A.jpeg?scale-down-to=512 512w,https://framerusercontent.com/images/ReJwRbXJwTFxetSzciMpxrBfK8A.jpeg?scale-down-to=1024 1024w,https://framerusercontent.com/images/ReJwRbXJwTFxetSzciMpxrBfK8A.jpeg?scale-down-to=2048 2048w,https://frameruse",
+      "alt": "",
+      "top": 1583,
+      "left": 30,
+      "w": 330,
+      "h": 500,
+      "radius": "0px",
+      "fit": "cover"
+    },
+    {
+      "src": "https://framerusercontent.com/images/f2kdZ2VnYMzJohVsHO2VMhmqNE.jpeg?scale-down-to=512",
+      "srcset": "https://framerusercontent.com/images/f2kdZ2VnYMzJohVsHO2VMhmqNE.jpeg?scale-down-to=512 512w,https://framerusercontent.com/images/f2kdZ2VnYMzJohVsHO2VMhmqNE.jpeg?scale-down-to=1024 1024w,https://framerusercontent.com/images/f2kdZ2VnYMzJohVsHO2VMhmqNE.jpeg?scale-down-to=2048 2048w,https://frameruserco",
+      "alt": "",
+      "top": 3719,
+      "left": 194,
+      "w": 127,
+      "h": 84,
+      "radius": "0px",
+      "fit": "cover"
+    },
+    {
+      "src": "https://framerusercontent.com/images/5o0R1uytbLqum3oZFhynbfelw5w.jpeg?scale-down-to=512",
+      "srcset": "https://framerusercontent.com/images/5o0R1uytbLqum3oZFhynbfelw5w.jpeg?scale-down-to=512 512w,https://framerusercontent.com/images/5o0R1uytbLqum3oZFhynbfelw5w.jpeg?scale-down-to=1024 1024w,https://framerusercontent.com/images/5o0R1uytbLqum3oZFhynbfelw5w.jpeg?scale-down-to=2048 2048w,https://frameruse",
+      "alt": "",
+      "top": 3584,
+      "left": 264,
+      "w": 126,
+      "h": 84,
+      "radius": "0px",
+      "fit": "cover"
+    },
+    {
+      "src": "https://framerusercontent.com/images/C5wWU0Nj6lv1KokCS11q95R2U.jpeg?scale-down-to=512",
+      "srcset": "https://framerusercontent.com/images/C5wWU0Nj6lv1KokCS11q95R2U.jpeg?scale-down-to=512 512w,https://framerusercontent.com/images/C5wWU0Nj6lv1KokCS11q95R2U.jpeg?scale-down-to=1024 1024w,https://framerusercontent.com/images/C5wWU0Nj6lv1KokCS11q95R2U.jpeg?scale-down-to=2048 2048w,https://frameruserconte",
+      "alt": "",
+      "top": 3247,
+      "left": 241,
+      "w": 126,
+      "h": 84,
+      "radius": "0px",
+      "fit": "cover"
+    },
+    {
+      "src": "https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=512",
+      "srcset": "https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=512 512w,https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=1024 1024w,https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=2048 2048w,https://frameruse",
+      "alt": "",
+      "top": 3154,
+      "left": 69,
+      "w": 126,
+      "h": 84,
+      "radius": "0px",
+      "fit": "cover"
+    },
+    {
+      "src": "https://framerusercontent.com/images/pqX1CuSJYsP7oDqUxXpKvHgP4VY.jpeg?scale-down-to=512",
+      "srcset": "https://framerusercontent.com/images/pqX1CuSJYsP7oDqUxXpKvHgP4VY.jpeg?scale-down-to=512 512w,https://framerusercontent.com/images/pqX1CuSJYsP7oDqUxXpKvHgP4VY.jpeg?scale-down-to=1024 1024w,https://framerusercontent.com/images/pqX1CuSJYsP7oDqUxXpKvHgP4VY.jpeg?scale-down-to=2048 2048w,https://frameruse",
+      "alt": "",
+      "top": 3627,
+      "left": 23,
+      "w": 126,
+      "h": 84,
+      "radius": "0px",
+      "fit": "cover"
+    },
+    {
+      "src": "https://framerusercontent.com/images/6pjIypyuTQFWu4YUfZUgCTztLTA.jpeg?scale-down-to=512",
+      "srcset": "https://framerusercontent.com/images/6pjIypyuTQFWu4YUfZUgCTztLTA.jpeg?scale-down-to=512 512w,https://framerusercontent.com/images/6pjIypyuTQFWu4YUfZUgCTztLTA.jpeg?scale-down-to=1024 1024w,https://framerusercontent.com/images/6pjIypyuTQFWu4YUfZUgCTztLTA.jpeg?scale-down-to=2048 2048w,https://frameruse",
+      "alt": "",
+      "top": 3297,
+      "left": 0,
+      "w": 126,
+      "h": 84,
+      "radius": "0px",
+      "fit": "cover"
+    },
+    {
+      "src": "https://framerusercontent.com/images/f2kdZ2VnYMzJohVsHO2VMhmqNE.jpeg?scale-down-to=512",
+      "srcset": "https://framerusercontent.com/images/f2kdZ2VnYMzJohVsHO2VMhmqNE.jpeg?scale-down-to=512 512w,https://framerusercontent.com/images/f2kdZ2VnYMzJohVsHO2VMhmqNE.jpeg?scale-down-to=1024 1024w,https://framerusercontent.com/images/f2kdZ2VnYMzJohVsHO2VMhmqNE.jpeg?scale-down-to=2048 2048w,https://frameruserco",
+      "alt": "",
+      "top": 13801,
+      "left": -43,
+      "w": 476,
+      "h": 1030,
+      "radius": "0px",
+      "fit": "cover"
+    },
+    {
+      "src": "https://framerusercontent.com/images/ztk37bNpQiL8L10UgVszhD7OSk.jpeg?scale-down-to=1024",
+      "srcset": "https://framerusercontent.com/images/ztk37bNpQiL8L10UgVszhD7OSk.jpeg?scale-down-to=1024 682w,https://framerusercontent.com/images/ztk37bNpQiL8L10UgVszhD7OSk.jpeg?scale-down-to=2048 1365w,https://framerusercontent.com/images/ztk37bNpQiL8L10UgVszhD7OSk.jpeg 1600w",
+      "alt": "",
+      "top": 13801,
+      "left": -43,
+      "w": 476,
+      "h": 1030,
+      "radius": "0px",
+      "fit": "cover"
+    },
+    {
+      "src": "https://framerusercontent.com/images/qzYmXsT9I39dWLW2f0Z5Wcv1XYg.jpeg?scale-down-to=512",
+      "srcset": "https://framerusercontent.com/images/qzYmXsT9I39dWLW2f0Z5Wcv1XYg.jpeg?scale-down-to=512 512w,https://framerusercontent.com/images/qzYmXsT9I39dWLW2f0Z5Wcv1XYg.jpeg?scale-down-to=1024 1024w,https://framerusercontent.com/images/qzYmXsT9I39dWLW2f0Z5Wcv1XYg.jpeg?scale-down-to=2048 2048w,https://frameruse",
+      "alt": "",
+      "top": 13801,
+      "left": -43,
+      "w": 476,
+      "h": 1030,
+      "radius": "0px",
+      "fit": "cover"
+    },
+    {
+      "src": "https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=512",
+      "srcset": "https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=512 512w,https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=1024 1024w,https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=2048 2048w,https://frameruse",
+      "alt": "",
+      "top": 7809,
+      "left": 30,
+      "w": 330,
+      "h": 355,
+      "radius": "0px",
+      "fit": "cover"
+    },
+    {
+      "src": "https://framerusercontent.com/images/cQ96QBtlZ09DlcjnzP1nobpNH4.jpeg?scale-down-to=512",
+      "srcset": "https://framerusercontent.com/images/cQ96QBtlZ09DlcjnzP1nobpNH4.jpeg?scale-down-to=512 512w,https://framerusercontent.com/images/cQ96QBtlZ09DlcjnzP1nobpNH4.jpeg?scale-down-to=1024 1024w,https://framerusercontent.com/images/cQ96QBtlZ09DlcjnzP1nobpNH4.jpeg?scale-down-to=2048 2048w,https://frameruserco",
+      "alt": "",
+      "top": 8164,
+      "left": 30,
+      "w": 330,
+      "h": 355,
+      "radius": "0px",
+      "fit": "cover"
+    },
+    {
+      "src": "https://framerusercontent.com/images/C5wWU0Nj6lv1KokCS11q95R2U.jpeg?scale-down-to=512",
+      "srcset": "https://framerusercontent.com/images/C5wWU0Nj6lv1KokCS11q95R2U.jpeg?scale-down-to=512 512w,https://framerusercontent.com/images/C5wWU0Nj6lv1KokCS11q95R2U.jpeg?scale-down-to=1024 1024w,https://framerusercontent.com/images/C5wWU0Nj6lv1KokCS11q95R2U.jpeg?scale-down-to=2048 2048w,https://frameruserconte",
+      "alt": "",
+      "top": 8519,
+      "left": 30,
+      "w": 330,
+      "h": 355,
+      "radius": "0px",
+      "fit": "cover"
+    },
+    {
+      "src": "https://framerusercontent.com/images/Azi0qnhCSNl9F2DbbhcDdJ5PSU.jpeg?scale-down-to=512",
+      "srcset": "https://framerusercontent.com/images/Azi0qnhCSNl9F2DbbhcDdJ5PSU.jpeg?scale-down-to=512 512w,https://framerusercontent.com/images/Azi0qnhCSNl9F2DbbhcDdJ5PSU.jpeg?scale-down-to=1024 1024w,https://framerusercontent.com/images/Azi0qnhCSNl9F2DbbhcDdJ5PSU.jpeg?scale-down-to=2048 2048w,https://frameruserco",
+      "alt": "",
+      "top": 8874,
+      "left": 30,
+      "w": 330,
+      "h": 355,
+      "radius": "0px",
+      "fit": "cover"
+    },
+    {
+      "src": "https://framerusercontent.com/images/76IaKs5JWcJKb3g9FTLbXakrkQ.jpeg?scale-down-to=1024",
+      "srcset": "https://framerusercontent.com/images/76IaKs5JWcJKb3g9FTLbXakrkQ.jpeg?scale-down-to=1024 771w,https://framerusercontent.com/images/76IaKs5JWcJKb3g9FTLbXakrkQ.jpeg?scale-down-to=2048 1542w,https://framerusercontent.com/images/76IaKs5JWcJKb3g9FTLbXakrkQ.jpeg 1808w",
+      "alt": "Meet Anthoni: The Visionary Behind Found + Formed",
+      "top": 9687,
+      "left": 30,
+      "w": 330,
+      "h": 438,
+      "radius": "0px",
+      "fit": "fill"
+    },
+    {
+      "src": "https://framerusercontent.com/images/c7qpAUGpAVeH4OcIVA0bCOiQIV4.jpg?scale-down-to=1024",
+      "srcset": "https://framerusercontent.com/images/c7qpAUGpAVeH4OcIVA0bCOiQIV4.jpg?scale-down-to=1024 682w,https://framerusercontent.com/images/c7qpAUGpAVeH4OcIVA0bCOiQIV4.jpg?scale-down-to=2048 1365w,https://framerusercontent.com/images/c7qpAUGpAVeH4OcIVA0bCOiQIV4.jpg?scale-down-to=4096 2730w,https://frameruserc",
+      "alt": "Found + Formed Nominated as Top 3 Architecture Bureau in Germany",
+      "top": 10273,
+      "left": 30,
+      "w": 330,
+      "h": 495,
+      "radius": "0px",
+      "fit": "fill"
+    },
+    {
+      "src": "https://framerusercontent.com/images/IjUpvkvBshn9VuR2lXanbUgCQK4.jpeg?scale-down-to=512",
+      "srcset": "https://framerusercontent.com/images/IjUpvkvBshn9VuR2lXanbUgCQK4.jpeg?scale-down-to=512 512w,https://framerusercontent.com/images/IjUpvkvBshn9VuR2lXanbUgCQK4.jpeg?scale-down-to=1024 1024w,https://framerusercontent.com/images/IjUpvkvBshn9VuR2lXanbUgCQK4.jpeg?scale-down-to=2048 2048w,https://frameruse",
+      "alt": "Latest Commercial Design by Found + Formed",
+      "top": 10915,
+      "left": 30,
+      "w": 330,
+      "h": 330,
+      "radius": "0px",
+      "fit": "fill"
+    },
+    {
+      "src": "https://framerusercontent.com/images/5o0R1uytbLqum3oZFhynbfelw5w.jpeg?scale-down-to=512",
+      "srcset": "https://framerusercontent.com/images/5o0R1uytbLqum3oZFhynbfelw5w.jpeg?scale-down-to=512 512w,https://framerusercontent.com/images/5o0R1uytbLqum3oZFhynbfelw5w.jpeg?scale-down-to=1024 1024w,https://framerusercontent.com/images/5o0R1uytbLqum3oZFhynbfelw5w.jpeg?scale-down-to=2048 2048w,https://frameruse",
+      "alt": "",
+      "top": 12122,
+      "left": 30,
+      "w": 164,
+      "h": 109,
+      "radius": "0px",
+      "fit": "cover"
+    },
+    {
+      "src": "https://framerusercontent.com/images/C5wWU0Nj6lv1KokCS11q95R2U.jpeg?scale-down-to=512",
+      "srcset": "https://framerusercontent.com/images/C5wWU0Nj6lv1KokCS11q95R2U.jpeg?scale-down-to=512 512w,https://framerusercontent.com/images/C5wWU0Nj6lv1KokCS11q95R2U.jpeg?scale-down-to=1024 1024w,https://framerusercontent.com/images/C5wWU0Nj6lv1KokCS11q95R2U.jpeg?scale-down-to=2048 2048w,https://frameruserconte",
+      "alt": "",
+      "top": 12380,
+      "left": 148,
+      "w": 215,
+      "h": 129,
+      "radius": "0px",
+      "fit": "cover"
+    },
+    {
+      "src": "https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=512",
+      "srcset": "https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=512 512w,https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=1024 1024w,https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=2048 2048w,https://frameruse",
+      "alt": "",
+      "top": 12679,
+      "left": 66,
+      "w": 133,
+      "h": 163,
+      "radius": "0px",
+      "fit": "cover"
+    },
+    {
+      "src": "https://framerusercontent.com/images/cQ96QBtlZ09DlcjnzP1nobpNH4.jpeg?scale-down-to=512",
+      "srcset": "https://framerusercontent.com/images/cQ96QBtlZ09DlcjnzP1nobpNH4.jpeg?scale-down-to=512 512w,https://framerusercontent.com/images/cQ96QBtlZ09DlcjnzP1nobpNH4.jpeg?scale-down-to=1024 1024w,https://framerusercontent.com/images/cQ96QBtlZ09DlcjnzP1nobpNH4.jpeg?scale-down-to=2048 2048w,https://frameruserco",
+      "alt": "",
+      "top": 12983,
+      "left": 183,
+      "w": 140,
+      "h": 138,
+      "radius": "0px",
+      "fit": "cover"
+    }
+  ],
+  "height": 14698,
+  "shots": [
+    {
+      "y": 0,
+      "path": "docs/design-references/found-formed/scroll/mobile-00000.png"
+    },
+    {
+      "y": 717,
+      "path": "docs/design-references/found-formed/scroll/mobile-00717.png"
+    },
+    {
+      "y": 1434,
+      "path": "docs/design-references/found-formed/scroll/mobile-01434.png"
+    },
+    {
+      "y": 2151,
+      "path": "docs/design-references/found-formed/scroll/mobile-02151.png"
+    },
+    {
+      "y": 2868,
+      "path": "docs/design-references/found-formed/scroll/mobile-02868.png"
+    },
+    {
+      "y": 3585,
+      "path": "docs/design-references/found-formed/scroll/mobile-03585.png"
+    },
+    {
+      "y": 4302,
+      "path": "docs/design-references/found-formed/scroll/mobile-04302.png"
+    },
+    {
+      "y": 5019,
+      "path": "docs/design-references/found-formed/scroll/mobile-05019.png"
+    },
+    {
+      "y": 5736,
+      "path": "docs/design-references/found-formed/scroll/mobile-05736.png"
+    },
+    {
+      "y": 6453,
+      "path": "docs/design-references/found-formed/scroll/mobile-06453.png"
+    },
+    {
+      "y": 7170,
+      "path": "docs/design-references/found-formed/scroll/mobile-07170.png"
+    },
+    {
+      "y": 7887,
+      "path": "docs/design-references/found-formed/scroll/mobile-07887.png"
+    },
+    {
+      "y": 8604,
+      "path": "docs/design-references/found-formed/scroll/mobile-08604.png"
+    },
+    {
+      "y": 9321,
+      "path": "docs/design-references/found-formed/scroll/mobile-09321.png"
+    },
+    {
+      "y": 10038,
+      "path": "docs/design-references/found-formed/scroll/mobile-10038.png"
+    },
+    {
+      "y": 10755,
+      "path": "docs/design-references/found-formed/scroll/mobile-10755.png"
+    },
+    {
+      "y": 11472,
+      "path": "docs/design-references/found-formed/scroll/mobile-11472.png"
+    },
+    {
+      "y": 12189,
+      "path": "docs/design-references/found-formed/scroll/mobile-12189.png"
+    },
+    {
+      "y": 12906,
+      "path": "docs/design-references/found-formed/scroll/mobile-12906.png"
+    },
+    {
+      "y": 13623,
+      "path": "docs/design-references/found-formed/scroll/mobile-13623.png"
+    },
+    {
+      "y": 14340,
+      "path": "docs/design-references/found-formed/scroll/mobile-14340.png"
+    }
+  ]
+}

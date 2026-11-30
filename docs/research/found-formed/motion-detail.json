@@ -1,0 +1,7372 @@
+{
+  "about": {
+    "h": 5873,
+    "appear": 5,
+    "blocks": [
+      {
+        "text": "Founded on the belief that spaces shape experiences, Found + Formed emerged from a desire to create ",
+        "spans": 121,
+        "revealed": 121,
+        "top": 422
+      },
+      {
+        "text": "Our Approach",
+        "spans": 11,
+        "revealed": 0,
+        "top": 1000
+      },
+      {
+        "text": "We believe that design should reflect the unique character of each space and client. Guided by a min",
+        "spans": 264,
+        "revealed": 0,
+        "top": 1304
+      },
+      {
+        "text": "From initial concept to final touches, Found + Formed offers a range of services designed to meet th",
+        "spans": 234,
+        "revealed": 0,
+        "top": 1843
+      },
+      {
+        "text": "Our Team",
+        "spans": 7,
+        "revealed": 0,
+        "top": 3042
+      },
+      {
+        "text": "Our work has been recognized for its quality and design excellence, earning accolades from industry ",
+        "spans": 103,
+        "revealed": 0,
+        "top": 4368
+      }
+    ]
+  },
+  "projects": [
+    {
+      "y": 3693,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": -402,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -906,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -1005,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -501,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -589,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -661,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -1872,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -1293,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 3800,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": -509,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -1013,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -1112,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -608,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -696,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -768,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -1979,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -1400,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 4000,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": -709,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -1213,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -1312,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -808,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -896,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -968,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -2179,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -1600,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 4200,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": -909,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -1413,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -1512,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -1008,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -1096,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -1168,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -2379,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -1800,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 4400,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": -1109,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -1613,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -1712,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -1208,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -1296,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -1368,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -2579,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -2000,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 4593,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": -1302,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -1806,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -1905,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -1401,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -1489,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -1561,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -2772,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -2193,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 4700,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": -1409,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -1913,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -2012,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -1508,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -1596,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -1668,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -2879,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -2300,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 4900,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": -1609,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -2113,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -2212,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -1708,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -1796,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -1868,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -3079,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -2500,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 5100,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": -1809,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -2313,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -2412,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -1908,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -1996,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -2068,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -3279,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -2700,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 5300,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": -2009,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -2513,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -2612,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -2108,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -2196,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -2268,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -3479,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -2900,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 5493,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": -2202,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -2706,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -2805,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -2301,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -2389,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -2461,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -3672,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -3093,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 5600,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": -2309,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -2813,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -2912,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -2408,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -2496,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -2568,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -3779,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -3200,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 5800,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": -2509,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -3013,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -3112,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -2608,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -2696,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -2768,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -3979,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -3400,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 6000,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": -2709,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -3213,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -3312,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -2808,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -2896,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -2968,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -4179,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -3600,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 6200,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": -2909,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -3413,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -3512,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -3008,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -3096,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -3168,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -4379,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -3800,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 6393,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": -3102,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -3606,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -3705,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -3201,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -3289,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -3361,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -4572,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -3993,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "projects/sanur-house": {
+    "h": 5734,
+    "appear": 4,
+    "blocks": [
+      {
+        "text": "Interior Design",
+        "spans": 14,
+        "revealed": 14,
+        "top": 849
+      },
+      {
+        "text": "-",
+        "spans": 1,
+        "revealed": 1,
+        "top": 844
+      }
+    ]
+  },
+  "news": {
+    "h": 3189,
+    "appear": 4,
+    "blocks": [
+      {
+        "text": "Dive into our latest thoughts on design, industry trends, and behind-the-scenes looks at our project",
+        "spans": 150,
+        "revealed": 150,
+        "top": 210
+      }
+    ]
+  },
+  "news/meet-anthoni-the-visionary-behind-found-formed": {
+    "h": 4416,
+    "appear": 4,
+    "blocks": [
+      {
+        "text": "Studio",
+        "spans": 1,
+        "revealed": 1,
+        "top": 361
+      },
+      {
+        "text": "|",
+        "spans": 1,
+        "revealed": 1,
+        "top": 361
+      },
+      {
+        "text": "Apr 2, 2024",
+        "spans": 3,
+        "revealed": 3,
+        "top": 361
+      },
+      {
+        "text": "|",
+        "spans": 1,
+        "revealed": 1,
+        "top": 361
+      },
+      {
+        "text": "4 Min Read",
+        "spans": 3,
+        "revealed": 3,
+        "top": 361
+      }
+    ]
+  },
+  "contact": {
+    "h": 900,
+    "appear": 5,
+    "blocks": [
+      {
+        "text": "Contact",
+        "spans": 7,
+        "revealed": 7,
+        "top": 150
+      }
+    ]
+  },
+  "heroTextStructure": {
+    "words": [
+      {
+        "tag": "SPAN",
+        "text": "Crafting",
+        "style": "white-space:nowrap",
+        "childCount": 8,
+        "childOpacities": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "tag": "SPAN",
+        "text": "interiors",
+        "style": "white-space:nowrap",
+        "childCount": 9,
+        "childOpacities": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "tag": "SPAN",
+        "text": "that",
+        "style": "white-space:nowrap",
+        "childCount": 4,
+        "childOpacities": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "tag": "SPAN",
+        "text": "blend",
+        "style": "white-space:nowrap",
+        "childCount": 5,
+        "childOpacities": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "tag": "SPAN",
+        "text": "serenity",
+        "style": "white-space:nowrap",
+        "childCount": 8,
+        "childOpacities": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "tag": "SPAN",
+        "text": "and",
+        "style": "white-space:nowrap",
+        "childCount": 3,
+        "childOpacities": [
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "tag": "SPAN",
+        "text": "style,",
+        "style": "white-space:nowrap",
+        "childCount": 6,
+        "childOpacities": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "tag": "SPAN",
+        "text": "Found",
+        "style": "white-space:nowrap",
+        "childCount": 5,
+        "childOpacities": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "tag": "SPAN",
+        "text": "+",
+        "style": "white-space:nowrap",
+        "childCount": 1,
+        "childOpacities": [
+          "1"
+        ]
+      },
+      {
+        "tag": "SPAN",
+        "text": "Formed",
+        "style": "white-space:nowrap",
+        "childCount": 6,
+        "childOpacities": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "tag": "SPAN",
+        "text": "brings",
+        "style": "white-space:nowrap",
+        "childCount": 6,
+        "childOpacities": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      {
+        "tag": "SPAN",
+        "text": "thoughtful",
+        "style": "white-space:nowrap",
+        "childCount": 10,
+        "childOpacities": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      }
+    ],
+    "wordCount": 27
+  },
+  "menu": [
+    {
+      "ms": 0,
+      "menu": {
+        "top": -61,
+        "h": 723,
+        "t": "matrix(1, 0, 0, 1.0465, 0, -58.4234)",
+        "o": "1"
+      },
+      "navTop": 30,
+      "links": [
+        {
+          "text": "About",
+          "x": "none",
+          "o": "1",
+          "top": 119
+        },
+        {
+          "text": "Projects",
+          "x": "none",
+          "o": "1",
+          "top": 197
+        },
+        {
+          "text": "News",
+          "x": "none",
+          "o": "1",
+          "top": 275
+        },
+        {
+          "text": "Contact",
+          "x": "none",
+          "o": "1",
+          "top": 353
+        }
+      ]
+    },
+    {
+      "ms": 80,
+      "menu": {
+        "top": -39,
+        "h": 786,
+        "t": "matrix(1, 0, 0, 1.02703, 0, -33.9586)",
+        "o": "1"
+      },
+      "navTop": 30,
+      "links": [
+        {
+          "text": "About",
+          "x": "none",
+          "o": "1",
+          "top": 141
+        },
+        {
+          "text": "Projects",
+          "x": "none",
+          "o": "1",
+          "top": 219
+        },
+        {
+          "text": "News",
+          "x": "none",
+          "o": "1",
+          "top": 297
+        },
+        {
+          "text": "Contact",
+          "x": "none",
+          "o": "1",
+          "top": 375
+        }
+      ]
+    },
+    {
+      "ms": 160,
+      "menu": {
+        "top": -4,
+        "h": 887,
+        "t": "matrix(1, 0, 0, 1.0026, 0, -3.26208)",
+        "o": "1"
+      },
+      "navTop": 30,
+      "links": [
+        {
+          "text": "About",
+          "x": "none",
+          "o": "1",
+          "top": 176
+        },
+        {
+          "text": "Projects",
+          "x": "none",
+          "o": "1",
+          "top": 254
+        },
+        {
+          "text": "News",
+          "x": "none",
+          "o": "1",
+          "top": 332
+        },
+        {
+          "text": "Contact",
+          "x": "none",
+          "o": "1",
+          "top": 410
+        }
+      ]
+    },
+    {
+      "ms": 240,
+      "menu": {
+        "top": -1,
+        "h": 898,
+        "t": "matrix(1, 0, 0, 1.00046, 0, -0.572994)",
+        "o": "1"
+      },
+      "navTop": 30,
+      "links": [
+        {
+          "text": "About",
+          "x": "none",
+          "o": "1",
+          "top": 179
+        },
+        {
+          "text": "Projects",
+          "x": "none",
+          "o": "1",
+          "top": 257
+        },
+        {
+          "text": "News",
+          "x": "none",
+          "o": "1",
+          "top": 335
+        },
+        {
+          "text": "Contact",
+          "x": "none",
+          "o": "1",
+          "top": 413
+        }
+      ]
+    },
+    {
+      "ms": 320,
+      "menu": {
+        "top": 0,
+        "h": 900,
+        "t": "matrix(1, 0, 0, 1, 0, 0.0127171)",
+        "o": "1"
+      },
+      "navTop": 30,
+      "links": [
+        {
+          "text": "About",
+          "x": "none",
+          "o": "1",
+          "top": 180
+        },
+        {
+          "text": "Projects",
+          "x": "none",
+          "o": "1",
+          "top": 258
+        },
+        {
+          "text": "News",
+          "x": "none",
+          "o": "1",
+          "top": 336
+        },
+        {
+          "text": "Contact",
+          "x": "none",
+          "o": "1",
+          "top": 414
+        }
+      ]
+    },
+    {
+      "ms": 400,
+      "menu": {
+        "top": 0,
+        "h": 900,
+        "t": "none",
+        "o": "1"
+      },
+      "navTop": 30,
+      "links": [
+        {
+          "text": "About",
+          "x": "none",
+          "o": "1",
+          "top": 180
+        },
+        {
+          "text": "Projects",
+          "x": "none",
+          "o": "1",
+          "top": 258
+        },
+        {
+          "text": "News",
+          "x": "none",
+          "o": "1",
+          "top": 336
+        },
+        {
+          "text": "Contact",
+          "x": "none",
+          "o": "1",
+          "top": 414
+        }
+      ]
+    },
+    {
+      "ms": 480,
+      "menu": {
+        "top": 0,
+        "h": 900,
+        "t": "none",
+        "o": "1"
+      },
+      "navTop": 30,
+      "links": [
+        {
+          "text": "About",
+          "x": "none",
+          "o": "1",
+          "top": 180
+        },
+        {
+          "text": "Projects",
+          "x": "none",
+          "o": "1",
+          "top": 258
+        },
+        {
+          "text": "News",
+          "x": "none",
+          "o": "1",
+          "top": 336
+        },
+        {
+          "text": "Contact",
+          "x": "none",
+          "o": "1",
+          "top": 414
+        }
+      ]
+    },
+    {
+      "ms": 560,
+      "menu": {
+        "top": 0,
+        "h": 900,
+        "t": "none",
+        "o": "1"
+      },
+      "navTop": 30,
+      "links": [
+        {
+          "text": "About",
+          "x": "none",
+          "o": "1",
+          "top": 180
+        },
+        {
+          "text": "Projects",
+          "x": "none",
+          "o": "1",
+          "top": 258
+        },
+        {
+          "text": "News",
+          "x": "none",
+          "o": "1",
+          "top": 336
+        },
+        {
+          "text": "Contact",
+          "x": "none",
+          "o": "1",
+          "top": 414
+        }
+      ]
+    },
+    {
+      "ms": 640,
+      "menu": {
+        "top": 0,
+        "h": 900,
+        "t": "none",
+        "o": "1"
+      },
+      "navTop": 30,
+      "links": [
+        {
+          "text": "About",
+          "x": "none",
+          "o": "1",
+          "top": 180
+        },
+        {
+          "text": "Projects",
+          "x": "none",
+          "o": "1",
+          "top": 258
+        },
+        {
+          "text": "News",
+          "x": "none",
+          "o": "1",
+          "top": 336
+        },
+        {
+          "text": "Contact",
+          "x": "none",
+          "o": "1",
+          "top": 414
+        }
+      ]
+    },
+    {
+      "ms": 720,
+      "menu": {
+        "top": 0,
+        "h": 900,
+        "t": "none",
+        "o": "1"
+      },
+      "navTop": 30,
+      "links": [
+        {
+          "text": "About",
+          "x": "none",
+          "o": "1",
+          "top": 180
+        },
+        {
+          "text": "Projects",
+          "x": "none",
+          "o": "1",
+          "top": 258
+        },
+        {
+          "text": "News",
+          "x": "none",
+          "o": "1",
+          "top": 336
+        },
+        {
+          "text": "Contact",
+          "x": "none",
+          "o": "1",
+          "top": 414
+        }
+      ]
+    },
+    {
+      "ms": 800,
+      "menu": {
+        "top": 0,
+        "h": 900,
+        "t": "none",
+        "o": "1"
+      },
+      "navTop": 30,
+      "links": [
+        {
+          "text": "About",
+          "x": "none",
+          "o": "1",
+          "top": 180
+        },
+        {
+          "text": "Projects",
+          "x": "none",
+          "o": "1",
+          "top": 258
+        },
+        {
+          "text": "News",
+          "x": "none",
+          "o": "1",
+          "top": 336
+        },
+        {
+          "text": "Contact",
+          "x": "none",
+          "o": "1",
+          "top": 414
+        }
+      ]
+    },
+    {
+      "ms": 880,
+      "menu": {
+        "top": 0,
+        "h": 900,
+        "t": "none",
+        "o": "1"
+      },
+      "navTop": 30,
+      "links": [
+        {
+          "text": "About",
+          "x": "none",
+          "o": "1",
+          "top": 180
+        },
+        {
+          "text": "Projects",
+          "x": "none",
+          "o": "1",
+          "top": 258
+        },
+        {
+          "text": "News",
+          "x": "none",
+          "o": "1",
+          "top": 336
+        },
+        {
+          "text": "Contact",
+          "x": "none",
+          "o": "1",
+          "top": 414
+        }
+      ]
+    },
+    {
+      "ms": 960,
+      "menu": {
+        "top": 0,
+        "h": 900,
+        "t": "none",
+        "o": "1"
+      },
+      "navTop": 30,
+      "links": [
+        {
+          "text": "About",
+          "x": "none",
+          "o": "1",
+          "top": 180
+        },
+        {
+          "text": "Projects",
+          "x": "none",
+          "o": "1",
+          "top": 258
+        },
+        {
+          "text": "News",
+          "x": "none",
+          "o": "1",
+          "top": 336
+        },
+        {
+          "text": "Contact",
+          "x": "none",
+          "o": "1",
+          "top": 414
+        }
+      ]
+    },
+    {
+      "ms": 1040,
+      "menu": {
+        "top": 0,
+        "h": 900,
+        "t": "none",
+        "o": "1"
+      },
+      "navTop": 30,
+      "links": [
+        {
+          "text": "About",
+          "x": "none",
+          "o": "1",
+          "top": 180
+        },
+        {
+          "text": "Projects",
+          "x": "none",
+          "o": "1",
+          "top": 258
+        },
+        {
+          "text": "News",
+          "x": "none",
+          "o": "1",
+          "top": 336
+        },
+        {
+          "text": "Contact",
+          "x": "none",
+          "o": "1",
+          "top": 414
+        }
+      ]
+    }
+  ],
+  "collage": [
+    {
+      "y": 1700,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1.28872, 0, 0, 1.28872, -176.794, -188.503)",
+          "o": "1",
+          "top": 801,
+          "left": 616,
+          "w": 383,
+          "h": 255,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-ooywu6",
+          "t": "matrix(1.28872, 0, 0, 1.28872, -127.037, -40.4207)",
+          "o": "1",
+          "top": 676,
+          "left": 974,
+          "w": 382,
+          "h": 255,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1.28872, 0, 0, 1.28872, -244.94, -32.5945)",
+          "o": "1",
+          "top": 453,
+          "left": 835,
+          "w": 382,
+          "h": 255,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1.28872, 0, 0, 1.28872, -119.347, -3.7226)",
+          "o": "1",
+          "top": 383,
+          "left": 443,
+          "w": 382,
+          "h": 255,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1.28872, 0, 0, 1.28872, -51.4977, -161.075)",
+          "o": "1",
+          "top": 730,
+          "left": 223,
+          "w": 382,
+          "h": 255,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1xskrnb",
+          "t": "matrix(1.28872, 0, 0, 1.28872, 127.037, 41.8643)",
+          "o": "1",
+          "top": 514,
+          "left": 84,
+          "w": 382,
+          "h": 255,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, 28.5932, -25.2031)",
+          "o": "0.329925",
+          "top": 732,
+          "left": 792,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -239.21, -25.2031)",
+          "o": "0.329925",
+          "top": 660,
+          "left": 438,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": 121,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": 700,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 1821,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1.1633, 0, 0, 1.1633, -164.503, -149.622)",
+          "o": "1",
+          "top": 732,
+          "left": 646,
+          "w": 345,
+          "h": 230,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-ooywu6",
+          "t": "matrix(1.1633, 0, 0, 1.1633, -71.8505, -22.8615)",
+          "o": "1",
+          "top": 585,
+          "left": 1048,
+          "w": 345,
+          "h": 230,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1.1633, 0, 0, 1.1633, -202.923, -61.4418)",
+          "o": "1",
+          "top": 316,
+          "left": 896,
+          "w": 345,
+          "h": 230,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1.1633, 0, 0, 1.1633, -131.889, -45.1121)",
+          "o": "1",
+          "top": 233,
+          "left": 449,
+          "w": 345,
+          "h": 230,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1.1633, 0, 0, 1.1633, -93.5144, -134.109)",
+          "o": "1",
+          "top": 648,
+          "left": 199,
+          "w": 345,
+          "h": 230,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1xskrnb",
+          "t": "matrix(1.1633, 0, 0, 1.1633, 71.8505, 23.678)",
+          "o": "1",
+          "top": 387,
+          "left": 48,
+          "w": 345,
+          "h": 230,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -12.0474, -25.2031)",
+          "o": "0.533128",
+          "top": 611,
+          "left": 751,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -198.57, -25.2031)",
+          "o": "0.533128",
+          "top": 539,
+          "left": 478,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": 0,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": 579,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 2100,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1.00567, 0, 0, 1.00567, -149.056, -100.759)",
+          "o": "1",
+          "top": 646,
+          "left": 685,
+          "w": 299,
+          "h": 199,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-ooywu6",
+          "t": "matrix(1.00567, 0, 0, 1.00567, -2.49666, -0.794393)",
+          "o": "1",
+          "top": 473,
+          "left": 1140,
+          "w": 298,
+          "h": 199,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1.00567, 0, 0, 1.00567, -150.12, -97.6949)",
+          "o": "1",
+          "top": 145,
+          "left": 972,
+          "w": 298,
+          "h": 199,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1.00567, 0, 0, 1.00567, -147.651, -97.1275)",
+          "o": "1",
+          "top": 46,
+          "left": 456,
+          "w": 298,
+          "h": 199,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1.00567, 0, 0, 1.00567, -146.318, -100.22)",
+          "o": "1",
+          "top": 547,
+          "left": 170,
+          "w": 298,
+          "h": 199,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1xskrnb",
+          "t": "matrix(1.00567, 0, 0, 1.00567, 2.49666, 0.822764)",
+          "o": "1",
+          "top": 229,
+          "left": 2,
+          "w": 298,
+          "h": 199,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -102.149, -25.2031)",
+          "o": "0.983634",
+          "top": 461,
+          "left": 661,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -108.469, -25.2031)",
+          "o": "0.983634",
+          "top": 389,
+          "left": 568,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -279,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": 300,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 2400,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.454, -98.8531)",
+          "o": "1",
+          "top": 648,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-ooywu6",
+          "t": "matrix(1, 0, 0, 1, 0.208515, 0.0663458)",
+          "o": "1",
+          "top": 474,
+          "left": 1144,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.06, -99.109)",
+          "o": "1",
+          "top": 144,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.266, -99.1564)",
+          "o": "1",
+          "top": 45,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.378, -98.8981)",
+          "o": "1",
+          "top": 549,
+          "left": 168,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1xskrnb",
+          "t": "matrix(1, 0, 0, 1, -0.208515, -0.0687153)",
+          "o": "1",
+          "top": 229,
+          "left": 0,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.695, -25.2031)",
+          "o": "1",
+          "top": 461,
+          "left": 657,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -104.922, -25.2031)",
+          "o": "1",
+          "top": 389,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -579,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": 0,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 2643,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99.002)",
+          "o": "1",
+          "top": 648,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-ooywu6",
+          "t": "matrix(1, 0, 0, 1, -0.0028691, 0)",
+          "o": "1",
+          "top": 474,
+          "left": 1144,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.221, -98.9985)",
+          "o": "1",
+          "top": 144,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -98.9978)",
+          "o": "1",
+          "top": 45,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.217, -99.0014)",
+          "o": "1",
+          "top": 549,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1xskrnb",
+          "t": "matrix(1, 0, 0, 1, 0.0028691, 0)",
+          "o": "1",
+          "top": 229,
+          "left": 0,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.418, -25.2031)",
+          "o": "1",
+          "top": 461,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.199, -25.2031)",
+          "o": "1",
+          "top": 389,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -822,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -243,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 2800,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": 491,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -13,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -112,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": 392,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": 304,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": 232,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -979,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -400,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 3000,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": 291,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -213,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -312,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": 192,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": 104,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": 32,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -1179,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -600,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 3200,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": 91,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -413,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -512,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -8,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -96,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -168,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -1379,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -800,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 3400,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": -109,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -613,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -712,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -208,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -296,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -368,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -1579,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -1000,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 3600,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": -309,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -813,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -912,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -408,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -496,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -568,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -1779,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -1200,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 3693,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fhimaj",
+          "t": "matrix(1, 0, 0, 1, -148.5, -99)",
+          "o": "1",
+          "top": -402,
+          "left": 687,
+          "w": 297,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-fdv2l2",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -906,
+          "left": 975,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-o782a6",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -1005,
+          "left": 457,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-paqs3y",
+          "t": "matrix(1, 0, 0, 1, -148.219, -99)",
+          "o": "1",
+          "top": -501,
+          "left": 169,
+          "w": 296,
+          "h": 198,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1wtpaqy",
+          "t": "matrix(1, 0, 0, 1, -105.422, -25.2031)",
+          "o": "1",
+          "top": -589,
+          "left": 658,
+          "w": 211,
+          "h": 50,
+          "text": "Through Our Refined Design App"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-66hglc",
+          "t": "matrix(1, 0, 0, 1, -105.195, -25.2031)",
+          "o": "1",
+          "top": -661,
+          "left": 572,
+          "w": 210,
+          "h": 50,
+          "text": "A Collection of Spaces Transfo"
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-images",
+          "cls": "framer-na0dge",
+          "t": "none",
+          "o": "0",
+          "top": -1872,
+          "left": 0,
+          "w": 600,
+          "h": 1071,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": "trigger-text",
+          "cls": "framer-rq0u3e",
+          "t": "none",
+          "o": "0",
+          "top": -1293,
+          "left": 841,
+          "w": 599,
+          "h": 595,
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "cta": [
+    {
+      "y": 8766,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": "Bottom Container",
+          "cls": "framer-hfky08",
+          "t": "matrix(1, 0, 0, 1, -200, 0)",
+          "o": "1",
+          "top": 560,
+          "left": 162,
+          "w": 948,
+          "h": 146,
+          "text": "Into Reality Get In Touch"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1r935df",
+          "t": "matrix(1, 0, 0, 1, 0, -80)",
+          "o": "1",
+          "top": 553,
+          "left": 385,
+          "w": 725,
+          "h": 160,
+          "text": "Into Reality"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 200)",
+          "o": "0.001",
+          "top": 753,
+          "left": 385,
+          "w": 254,
+          "h": 145,
+          "text": "Into"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 200)",
+          "o": "0.001",
+          "top": 753,
+          "left": 672,
+          "w": 437,
+          "h": 145,
+          "text": "Reality"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1vs3va2-container",
+          "t": "none",
+          "o": "0",
+          "top": 623,
+          "left": 200,
+          "w": 136,
+          "h": 19,
+          "text": "Get In Touch"
+        },
+        {
+          "tag": "DIV",
+          "name": "Middle Container",
+          "cls": "framer-3tm18g",
+          "t": "matrix(1, 0, 0, 1, 200, 0)",
+          "o": "1",
+          "top": 378,
+          "left": 340,
+          "w": 1043,
+          "h": 146,
+          "text": "Ready to transform your space?"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 920,
+          "w": 9,
+          "h": 19,
+          "text": "R"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 929,
+          "w": 9,
+          "h": 19,
+          "text": "e"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 938,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 947,
+          "w": 10,
+          "h": 19,
+          "text": "d"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 956,
+          "w": 9,
+          "h": 19,
+          "text": "y"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 970,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 976,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 990,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 996,
+          "w": 6,
+          "h": 19,
+          "text": "r"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1001,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1010,
+          "w": 9,
+          "h": 19,
+          "text": "n"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1019,
+          "w": 8,
+          "h": 19,
+          "text": "s"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1027,
+          "w": 5,
+          "h": 19,
+          "text": "f"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1032,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1042,
+          "w": 6,
+          "h": 19,
+          "text": "r"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1047,
+          "w": 14,
+          "h": 19,
+          "text": "m"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1066,
+          "w": 9,
+          "h": 19,
+          "text": "y"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1075,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1084,
+          "w": 9,
+          "h": 19,
+          "text": "u"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1093,
+          "w": 6,
+          "h": 19,
+          "text": "r"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1103,
+          "w": 8,
+          "h": 19,
+          "text": "s"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1111,
+          "w": 10,
+          "h": 19,
+          "text": "p"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1121,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1130,
+          "w": 9,
+          "h": 19,
+          "text": "c"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1139,
+          "w": 9,
+          "h": 19,
+          "text": "e"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1148,
+          "w": 8,
+          "h": 19,
+          "text": "?"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1160,
+          "w": 9,
+          "h": 19,
+          "text": "R"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1170,
+          "w": 9,
+          "h": 19,
+          "text": "e"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1179,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1187,
+          "w": 9,
+          "h": 19,
+          "text": "c"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1196,
+          "w": 9,
+          "h": 19,
+          "text": "h"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1210,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1219,
+          "w": 9,
+          "h": 19,
+          "text": "u"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1228,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1239,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 9.85768)",
+          "o": "0.00544489",
+          "top": 443,
+          "left": 1245,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 920,
+          "w": 8,
+          "h": 19,
+          "text": "s"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 928,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 934,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 942,
+          "w": 6,
+          "h": 19,
+          "text": "r"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 948,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 959,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 971,
+          "w": 9,
+          "h": 19,
+          "text": "c"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 981,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 990,
+          "w": 9,
+          "h": 19,
+          "text": "n"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 999,
+          "w": 8,
+          "h": 19,
+          "text": "v"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1007,
+          "w": 9,
+          "h": 19,
+          "text": "e"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1016,
+          "w": 6,
+          "h": 19,
+          "text": "r"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1022,
+          "w": 8,
+          "h": 19,
+          "text": "s"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1030,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1038,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1045,
+          "w": 4,
+          "h": 19,
+          "text": "i"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1048,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1058,
+          "w": 9,
+          "h": 19,
+          "text": "n"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1071,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1080,
+          "w": 10,
+          "h": 19,
+          "text": "b"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1090,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1099,
+          "w": 9,
+          "h": 19,
+          "text": "u"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1108,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1119,
+          "w": 9,
+          "h": 19,
+          "text": "y"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1127,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1137,
+          "w": 9,
+          "h": 19,
+          "text": "u"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1146,
+          "w": 6,
+          "h": 19,
+          "text": "r"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1156,
+          "w": 8,
+          "h": 19,
+          "text": "v"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1164,
+          "w": 4,
+          "h": 19,
+          "text": "i"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1168,
+          "w": 8,
+          "h": 19,
+          "text": "s"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1176,
+          "w": 4,
+          "h": 19,
+          "text": "i"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1180,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1189,
+          "w": 9,
+          "h": 19,
+          "text": "n"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1203,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1211,
+          "w": 9,
+          "h": 19,
+          "text": "n"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1220,
+          "w": 10,
+          "h": 19,
+          "text": "d"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1234,
+          "w": 9,
+          "h": 19,
+          "text": "h"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1243,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 462,
+          "left": 1253,
+          "w": 12,
+          "h": 19,
+          "text": "w"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 920,
+          "w": 12,
+          "h": 19,
+          "text": "w"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 932,
+          "w": 9,
+          "h": 19,
+          "text": "e"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 945,
+          "w": 9,
+          "h": 19,
+          "text": "c"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 954,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 963,
+          "w": 9,
+          "h": 19,
+          "text": "n"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 976,
+          "w": 14,
+          "h": 19,
+          "text": "m"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 990,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 999,
+          "w": 8,
+          "h": 19,
+          "text": "k"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1006,
+          "w": 9,
+          "h": 19,
+          "text": "e"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1020,
+          "w": 4,
+          "h": 19,
+          "text": "i"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1023,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1034,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1047,
+          "w": 6,
+          "h": 19,
+          "text": "r"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1053,
+          "w": 9,
+          "h": 19,
+          "text": "e"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1062,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1070,
+          "w": 3,
+          "h": 19,
+          "text": "l"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1074,
+          "w": 4,
+          "h": 19,
+          "text": "i"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1077,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1083,
+          "w": 9,
+          "h": 19,
+          "text": "y"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1097,
+          "w": 12,
+          "h": 19,
+          "text": "w"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1109,
+          "w": 4,
+          "h": 19,
+          "text": "i"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1112,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1118,
+          "w": 9,
+          "h": 19,
+          "text": "h"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1132,
+          "w": 9,
+          "h": 19,
+          "text": "F"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1140,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1150,
+          "w": 9,
+          "h": 19,
+          "text": "u"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1159,
+          "w": 9,
+          "h": 19,
+          "text": "n"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1168,
+          "w": 10,
+          "h": 19,
+          "text": "d"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1182,
+          "w": 8,
+          "h": 19,
+          "text": "+"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1195,
+          "w": 9,
+          "h": 19,
+          "text": "F"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1203,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1213,
+          "w": 6,
+          "h": 19,
+          "text": "r"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1218,
+          "w": 14,
+          "h": 19,
+          "text": "m"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1232,
+          "w": 9,
+          "h": 19,
+          "text": "e"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1241,
+          "w": 10,
+          "h": 19,
+          "text": "d"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 10)",
+          "o": "0.001",
+          "top": 481,
+          "left": 1251,
+          "w": 3,
+          "h": 19,
+          "text": "."
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-15ncv8s",
+          "t": "matrix(1, 0, 0, 1, 0, -72.5)",
+          "o": "1",
+          "top": 378,
+          "left": 341,
+          "w": 474,
+          "h": 145,
+          "text": "Visions"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 200)",
+          "o": "0.001",
+          "top": 578,
+          "left": 341,
+          "w": 474,
+          "h": 145,
+          "text": "Visions"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-v781dk",
+          "t": "matrix(1, 0, 0, 1, -570.219, -72.5)",
+          "o": "1",
+          "top": 216,
+          "left": 150,
+          "w": 860,
+          "h": 145,
+          "text": "Transforming"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 124.175)",
+          "o": "0.329142",
+          "top": 340,
+          "left": 150,
+          "w": 860,
+          "h": 145,
+          "text": "Transforming"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1qmkdyf",
+          "t": "matrix(1, 0, 0, 1, 0, -110.391)",
+          "o": "1",
+          "top": 997,
+          "left": 30,
+          "w": 331,
+          "h": 221,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1duwwdo",
+          "t": "matrix(1, 0, 0, 1, 0, -168.477)",
+          "o": "1",
+          "top": 1272,
+          "left": 848,
+          "w": 562,
+          "h": 337,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1o8j082",
+          "t": "matrix(1, 0, 0, 1, -165.594, -203.945)",
+          "o": "1",
+          "top": 1753,
+          "left": 266,
+          "w": 331,
+          "h": 408,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-10izs1r",
+          "t": "matrix(1, 0, 0, 1, 0, -163.133)",
+          "o": "1",
+          "top": 2237,
+          "left": 886,
+          "w": 331,
+          "h": 326,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 9000,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": "Bottom Container",
+          "cls": "framer-hfky08",
+          "t": "matrix(1, 0, 0, 1, -200, 0)",
+          "o": "1",
+          "top": 560,
+          "left": 162,
+          "w": 948,
+          "h": 146,
+          "text": "Into Reality Get In Touch"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1r935df",
+          "t": "matrix(1, 0, 0, 1, 0, -80)",
+          "o": "1",
+          "top": 553,
+          "left": 385,
+          "w": 725,
+          "h": 160,
+          "text": "Into Reality"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 150.112)",
+          "o": "0.132021",
+          "top": 703,
+          "left": 385,
+          "w": 254,
+          "h": 145,
+          "text": "Into"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 200)",
+          "o": "0.001",
+          "top": 753,
+          "left": 672,
+          "w": 437,
+          "h": 145,
+          "text": "Reality"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1vs3va2-container",
+          "t": "none",
+          "o": "0",
+          "top": 623,
+          "left": 200,
+          "w": 136,
+          "h": 19,
+          "text": "Get In Touch"
+        },
+        {
+          "tag": "DIV",
+          "name": "Middle Container",
+          "cls": "framer-3tm18g",
+          "t": "matrix(1, 0, 0, 1, 200, 0)",
+          "o": "1",
+          "top": 377,
+          "left": 340,
+          "w": 1043,
+          "h": 146,
+          "text": "Ready to transform your space?"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 920,
+          "w": 9,
+          "h": 19,
+          "text": "R"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 929,
+          "w": 9,
+          "h": 19,
+          "text": "e"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 938,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 947,
+          "w": 10,
+          "h": 19,
+          "text": "d"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 956,
+          "w": 9,
+          "h": 19,
+          "text": "y"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 970,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 976,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 990,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 996,
+          "w": 6,
+          "h": 19,
+          "text": "r"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1001,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1010,
+          "w": 9,
+          "h": 19,
+          "text": "n"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1019,
+          "w": 8,
+          "h": 19,
+          "text": "s"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1027,
+          "w": 5,
+          "h": 19,
+          "text": "f"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1032,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1042,
+          "w": 6,
+          "h": 19,
+          "text": "r"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1047,
+          "w": 14,
+          "h": 19,
+          "text": "m"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1066,
+          "w": 9,
+          "h": 19,
+          "text": "y"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1075,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1084,
+          "w": 9,
+          "h": 19,
+          "text": "u"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1093,
+          "w": 6,
+          "h": 19,
+          "text": "r"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1103,
+          "w": 8,
+          "h": 19,
+          "text": "s"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1111,
+          "w": 10,
+          "h": 19,
+          "text": "p"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1121,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1130,
+          "w": 9,
+          "h": 19,
+          "text": "c"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1139,
+          "w": 9,
+          "h": 19,
+          "text": "e"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1148,
+          "w": 8,
+          "h": 19,
+          "text": "?"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1160,
+          "w": 9,
+          "h": 19,
+          "text": "R"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1170,
+          "w": 9,
+          "h": 19,
+          "text": "e"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1179,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1187,
+          "w": 9,
+          "h": 19,
+          "text": "c"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1196,
+          "w": 9,
+          "h": 19,
+          "text": "h"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1210,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1219,
+          "w": 9,
+          "h": 19,
+          "text": "u"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1228,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1239,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 1.96077)",
+          "o": "0.775813",
+          "top": 435,
+          "left": 1245,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 920,
+          "w": 8,
+          "h": 19,
+          "text": "s"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 928,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 934,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 942,
+          "w": 6,
+          "h": 19,
+          "text": "r"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 948,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 959,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 971,
+          "w": 9,
+          "h": 19,
+          "text": "c"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 981,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 990,
+          "w": 9,
+          "h": 19,
+          "text": "n"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 999,
+          "w": 8,
+          "h": 19,
+          "text": "v"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1007,
+          "w": 9,
+          "h": 19,
+          "text": "e"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1016,
+          "w": 6,
+          "h": 19,
+          "text": "r"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1022,
+          "w": 8,
+          "h": 19,
+          "text": "s"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1030,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1038,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1045,
+          "w": 4,
+          "h": 19,
+          "text": "i"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1048,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1058,
+          "w": 9,
+          "h": 19,
+          "text": "n"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1071,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1080,
+          "w": 10,
+          "h": 19,
+          "text": "b"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1090,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1099,
+          "w": 9,
+          "h": 19,
+          "text": "u"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1108,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1119,
+          "w": 9,
+          "h": 19,
+          "text": "y"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1127,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1137,
+          "w": 9,
+          "h": 19,
+          "text": "u"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1146,
+          "w": 6,
+          "h": 19,
+          "text": "r"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1156,
+          "w": 8,
+          "h": 19,
+          "text": "v"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1164,
+          "w": 4,
+          "h": 19,
+          "text": "i"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1168,
+          "w": 8,
+          "h": 19,
+          "text": "s"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1176,
+          "w": 4,
+          "h": 19,
+          "text": "i"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1180,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1189,
+          "w": 9,
+          "h": 19,
+          "text": "n"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1203,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1211,
+          "w": 9,
+          "h": 19,
+          "text": "n"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1220,
+          "w": 10,
+          "h": 19,
+          "text": "d"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1234,
+          "w": 9,
+          "h": 19,
+          "text": "h"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1243,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 3.08534)",
+          "o": "0.647999",
+          "top": 455,
+          "left": 1253,
+          "w": 12,
+          "h": 19,
+          "text": "w"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 920,
+          "w": 12,
+          "h": 19,
+          "text": "w"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 932,
+          "w": 9,
+          "h": 19,
+          "text": "e"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 945,
+          "w": 9,
+          "h": 19,
+          "text": "c"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 954,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 963,
+          "w": 9,
+          "h": 19,
+          "text": "n"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 976,
+          "w": 14,
+          "h": 19,
+          "text": "m"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 990,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 999,
+          "w": 8,
+          "h": 19,
+          "text": "k"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1006,
+          "w": 9,
+          "h": 19,
+          "text": "e"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1020,
+          "w": 4,
+          "h": 19,
+          "text": "i"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1023,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1034,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1047,
+          "w": 6,
+          "h": 19,
+          "text": "r"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1053,
+          "w": 9,
+          "h": 19,
+          "text": "e"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1062,
+          "w": 9,
+          "h": 19,
+          "text": "a"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1070,
+          "w": 3,
+          "h": 19,
+          "text": "l"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1074,
+          "w": 4,
+          "h": 19,
+          "text": "i"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1077,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1083,
+          "w": 9,
+          "h": 19,
+          "text": "y"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1097,
+          "w": 12,
+          "h": 19,
+          "text": "w"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1109,
+          "w": 4,
+          "h": 19,
+          "text": "i"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1112,
+          "w": 6,
+          "h": 19,
+          "text": "t"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1118,
+          "w": 9,
+          "h": 19,
+          "text": "h"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1132,
+          "w": 9,
+          "h": 19,
+          "text": "F"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1140,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1150,
+          "w": 9,
+          "h": 19,
+          "text": "u"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1159,
+          "w": 9,
+          "h": 19,
+          "text": "n"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1168,
+          "w": 10,
+          "h": 19,
+          "text": "d"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1182,
+          "w": 8,
+          "h": 19,
+          "text": "+"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1195,
+          "w": 9,
+          "h": 19,
+          "text": "F"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1203,
+          "w": 9,
+          "h": 19,
+          "text": "o"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1213,
+          "w": 6,
+          "h": 19,
+          "text": "r"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1218,
+          "w": 14,
+          "h": 19,
+          "text": "m"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1232,
+          "w": 9,
+          "h": 19,
+          "text": "e"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1241,
+          "w": 10,
+          "h": 19,
+          "text": "d"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 4.90845)",
+          "o": "0.431107",
+          "top": 476,
+          "left": 1251,
+          "w": 3,
+          "h": 19,
+          "text": "."
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-15ncv8s",
+          "t": "matrix(1, 0, 0, 1, 0, -72.5)",
+          "o": "1",
+          "top": 378,
+          "left": 341,
+          "w": 474,
+          "h": 145,
+          "text": "Visions"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 56.31)",
+          "o": "0.678093",
+          "top": 434,
+          "left": 341,
+          "w": 474,
+          "h": 145,
+          "text": "Visions"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-v781dk",
+          "t": "matrix(1, 0, 0, 1, -570.219, -72.5)",
+          "o": "1",
+          "top": 216,
+          "left": 150,
+          "w": 860,
+          "h": 145,
+          "text": "Transforming"
+        },
+        {
+          "tag": "SPAN",
+          "name": null,
+          "cls": "",
+          "t": "matrix(1, 0, 0, 1, 0, 22.0236)",
+          "o": "0.872026",
+          "top": 238,
+          "left": 150,
+          "w": 860,
+          "h": 145,
+          "text": "Transforming"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1qmkdyf",
+          "t": "matrix(1, 0, 0, 1, 0, -110.391)",
+          "o": "1",
+          "top": 763,
+          "left": 30,
+          "w": 331,
+          "h": 221,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1duwwdo",
+          "t": "matrix(1, 0, 0, 1, 0, -168.477)",
+          "o": "1",
+          "top": 1038,
+          "left": 848,
+          "w": 562,
+          "h": 337,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1o8j082",
+          "t": "matrix(1, 0, 0, 1, -165.594, -203.945)",
+          "o": "1",
+          "top": 1519,
+          "left": 266,
+          "w": 331,
+          "h": 408,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-10izs1r",
+          "t": "matrix(1, 0, 0, 1, 0, -163.133)",
+          "o": "1",
+          "top": 2003,
+          "left": 886,
+          "w": 331,
+          "h": 326,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 9400,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": "Bottom Container",
+          "cls": "framer-hfky08",
+          "t": "matrix(1, 0, 0, 1, -0.0387364, 0)",
+          "o": "1",
+          "top": 560,
+          "left": 362,
+          "w": 948,
+          "h": 146,
+          "text": "Into Reality Get In Touch"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1r935df",
+          "t": "matrix(1, 0, 0, 1, 0, -80)",
+          "o": "1",
+          "top": 553,
+          "left": 584,
+          "w": 725,
+          "h": 160,
+          "text": "Into Reality"
+        },
+        {
+          "tag": "DIV",
+          "name": "Middle Container",
+          "cls": "framer-3tm18g",
+          "t": "matrix(1, 0, 0, 1, 0.0387364, 0)",
+          "o": "1",
+          "top": 377,
+          "left": 140,
+          "w": 1043,
+          "h": 146,
+          "text": "Ready to transform your space?"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-15ncv8s",
+          "t": "matrix(1, 0, 0, 1, 0, -72.5)",
+          "o": "1",
+          "top": 378,
+          "left": 141,
+          "w": 474,
+          "h": 145,
+          "text": "Visions"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-v781dk",
+          "t": "matrix(1, 0, 0, 1, -430.23, -72.5)",
+          "o": "1",
+          "top": 216,
+          "left": 290,
+          "w": 860,
+          "h": 145,
+          "text": "Transforming"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1qmkdyf",
+          "t": "matrix(1, 0, 0, 1, 0, -110.391)",
+          "o": "1",
+          "top": 363,
+          "left": 30,
+          "w": 331,
+          "h": 221,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1duwwdo",
+          "t": "matrix(1, 0, 0, 1, 0, -168.477)",
+          "o": "1",
+          "top": 638,
+          "left": 848,
+          "w": 562,
+          "h": 337,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1o8j082",
+          "t": "matrix(1, 0, 0, 1, -165.594, -203.945)",
+          "o": "1",
+          "top": 1119,
+          "left": 266,
+          "w": 331,
+          "h": 408,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-10izs1r",
+          "t": "matrix(1, 0, 0, 1, 0, -163.133)",
+          "o": "1",
+          "top": 1603,
+          "left": 886,
+          "w": 331,
+          "h": 326,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 9800,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1r935df",
+          "t": "matrix(1, 0, 0, 1, 0, -80)",
+          "o": "1",
+          "top": 553,
+          "left": 585,
+          "w": 725,
+          "h": 160,
+          "text": "Into Reality"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-15ncv8s",
+          "t": "matrix(1, 0, 0, 1, 0, -72.5)",
+          "o": "1",
+          "top": 378,
+          "left": 141,
+          "w": 474,
+          "h": 145,
+          "text": "Visions"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-v781dk",
+          "t": "matrix(1, 0, 0, 1, -430.219, -72.5)",
+          "o": "1",
+          "top": 216,
+          "left": 290,
+          "w": 860,
+          "h": 145,
+          "text": "Transforming"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1qmkdyf",
+          "t": "matrix(1, 0, 0, 1, 0, -110.391)",
+          "o": "1",
+          "top": -37,
+          "left": 30,
+          "w": 331,
+          "h": 221,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1duwwdo",
+          "t": "matrix(1, 0, 0, 1, 0, -168.477)",
+          "o": "1",
+          "top": 238,
+          "left": 848,
+          "w": 562,
+          "h": 337,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1o8j082",
+          "t": "matrix(1, 0, 0, 1, -165.594, -203.945)",
+          "o": "1",
+          "top": 719,
+          "left": 266,
+          "w": 331,
+          "h": 408,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-10izs1r",
+          "t": "matrix(1, 0, 0, 1, 0, -163.133)",
+          "o": "1",
+          "top": 1203,
+          "left": 886,
+          "w": 331,
+          "h": 326,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 10200,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1r935df",
+          "t": "matrix(1, 0, 0, 1, 0, -80)",
+          "o": "1",
+          "top": 553,
+          "left": 585,
+          "w": 725,
+          "h": 160,
+          "text": "Into Reality"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-15ncv8s",
+          "t": "matrix(1, 0, 0, 1, 0, -72.5)",
+          "o": "1",
+          "top": 378,
+          "left": 141,
+          "w": 474,
+          "h": 145,
+          "text": "Visions"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-v781dk",
+          "t": "matrix(1, 0, 0, 1, -430.219, -72.5)",
+          "o": "1",
+          "top": 216,
+          "left": 290,
+          "w": 860,
+          "h": 145,
+          "text": "Transforming"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1qmkdyf",
+          "t": "matrix(1, 0, 0, 1, 0, -110.391)",
+          "o": "1",
+          "top": -437,
+          "left": 30,
+          "w": 331,
+          "h": 221,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1duwwdo",
+          "t": "matrix(1, 0, 0, 1, 0, -168.477)",
+          "o": "1",
+          "top": -162,
+          "left": 848,
+          "w": 562,
+          "h": 337,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1o8j082",
+          "t": "matrix(1, 0, 0, 1, -165.594, -203.945)",
+          "o": "1",
+          "top": 319,
+          "left": 266,
+          "w": 331,
+          "h": 408,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-10izs1r",
+          "t": "matrix(1, 0, 0, 1, 0, -163.133)",
+          "o": "1",
+          "top": 803,
+          "left": 886,
+          "w": 331,
+          "h": 326,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 10700,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1r935df",
+          "t": "matrix(1, 0, 0, 1, 0, -80)",
+          "o": "1",
+          "top": 553,
+          "left": 585,
+          "w": 725,
+          "h": 160,
+          "text": "Into Reality"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-15ncv8s",
+          "t": "matrix(1, 0, 0, 1, 0, -72.5)",
+          "o": "1",
+          "top": 378,
+          "left": 141,
+          "w": 474,
+          "h": 145,
+          "text": "Visions"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-v781dk",
+          "t": "matrix(1, 0, 0, 1, -430.219, -72.5)",
+          "o": "1",
+          "top": 216,
+          "left": 290,
+          "w": 860,
+          "h": 145,
+          "text": "Transforming"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1qmkdyf",
+          "t": "matrix(1, 0, 0, 1, 0, -110.391)",
+          "o": "1",
+          "top": -937,
+          "left": 30,
+          "w": 331,
+          "h": 221,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1duwwdo",
+          "t": "matrix(1, 0, 0, 1, 0, -168.477)",
+          "o": "1",
+          "top": -662,
+          "left": 848,
+          "w": 562,
+          "h": 337,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1o8j082",
+          "t": "matrix(1, 0, 0, 1, -165.594, -203.945)",
+          "o": "1",
+          "top": -181,
+          "left": 266,
+          "w": 331,
+          "h": 408,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-10izs1r",
+          "t": "matrix(1, 0, 0, 1, 0, -163.133)",
+          "o": "1",
+          "top": 303,
+          "left": 886,
+          "w": 331,
+          "h": 326,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 11200,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1r935df",
+          "t": "matrix(1, 0, 0, 1, 0, -80)",
+          "o": "1",
+          "top": 553,
+          "left": 585,
+          "w": 725,
+          "h": 160,
+          "text": "Into Reality"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-15ncv8s",
+          "t": "matrix(1, 0, 0, 1, 0, -72.5)",
+          "o": "1",
+          "top": 378,
+          "left": 141,
+          "w": 474,
+          "h": 145,
+          "text": "Visions"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-v781dk",
+          "t": "matrix(1, 0, 0, 1, -430.219, -72.5)",
+          "o": "1",
+          "top": 216,
+          "left": 290,
+          "w": 860,
+          "h": 145,
+          "text": "Transforming"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1qmkdyf",
+          "t": "matrix(1, 0, 0, 1, 0, -110.391)",
+          "o": "1",
+          "top": -1437,
+          "left": 30,
+          "w": 331,
+          "h": 221,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1duwwdo",
+          "t": "matrix(1, 0, 0, 1, 0, -168.477)",
+          "o": "1",
+          "top": -1162,
+          "left": 848,
+          "w": 562,
+          "h": 337,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1o8j082",
+          "t": "matrix(1, 0, 0, 1, -165.594, -203.945)",
+          "o": "1",
+          "top": -681,
+          "left": 266,
+          "w": 331,
+          "h": 408,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-10izs1r",
+          "t": "matrix(1, 0, 0, 1, 0, -163.133)",
+          "o": "1",
+          "top": -197,
+          "left": 886,
+          "w": 331,
+          "h": 326,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 11600,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1r935df",
+          "t": "matrix(1, 0, 0, 1, 0, -80)",
+          "o": "1",
+          "top": 511,
+          "left": 585,
+          "w": 725,
+          "h": 160,
+          "text": "Into Reality"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-15ncv8s",
+          "t": "matrix(1, 0, 0, 1, 0, -72.5)",
+          "o": "1",
+          "top": 336,
+          "left": 141,
+          "w": 474,
+          "h": 145,
+          "text": "Visions"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-v781dk",
+          "t": "matrix(1, 0, 0, 1, -430.219, -72.5)",
+          "o": "1",
+          "top": 174,
+          "left": 290,
+          "w": 860,
+          "h": 145,
+          "text": "Transforming"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1qmkdyf",
+          "t": "matrix(1, 0, 0, 1, 0, -110.391)",
+          "o": "1",
+          "top": -1837,
+          "left": 30,
+          "w": 331,
+          "h": 221,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1duwwdo",
+          "t": "matrix(1, 0, 0, 1, 0, -168.477)",
+          "o": "1",
+          "top": -1562,
+          "left": 848,
+          "w": 562,
+          "h": 337,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1o8j082",
+          "t": "matrix(1, 0, 0, 1, -165.594, -203.945)",
+          "o": "1",
+          "top": -1081,
+          "left": 266,
+          "w": 331,
+          "h": 408,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-10izs1r",
+          "t": "matrix(1, 0, 0, 1, 0, -163.133)",
+          "o": "1",
+          "top": -597,
+          "left": 886,
+          "w": 331,
+          "h": 326,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 12000,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1r935df",
+          "t": "matrix(1, 0, 0, 1, 0, -80)",
+          "o": "1",
+          "top": 111,
+          "left": 585,
+          "w": 725,
+          "h": 160,
+          "text": "Into Reality"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-15ncv8s",
+          "t": "matrix(1, 0, 0, 1, 0, -72.5)",
+          "o": "1",
+          "top": -64,
+          "left": 141,
+          "w": 474,
+          "h": 145,
+          "text": "Visions"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-v781dk",
+          "t": "matrix(1, 0, 0, 1, -430.219, -72.5)",
+          "o": "1",
+          "top": -226,
+          "left": 290,
+          "w": 860,
+          "h": 145,
+          "text": "Transforming"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1qmkdyf",
+          "t": "matrix(1, 0, 0, 1, 0, -110.391)",
+          "o": "1",
+          "top": -2237,
+          "left": 30,
+          "w": 331,
+          "h": 221,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1duwwdo",
+          "t": "matrix(1, 0, 0, 1, 0, -168.477)",
+          "o": "1",
+          "top": -1962,
+          "left": 848,
+          "w": 562,
+          "h": 337,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1o8j082",
+          "t": "matrix(1, 0, 0, 1, -165.594, -203.945)",
+          "o": "1",
+          "top": -1481,
+          "left": 266,
+          "w": 331,
+          "h": 408,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-10izs1r",
+          "t": "matrix(1, 0, 0, 1, 0, -163.133)",
+          "o": "1",
+          "top": -997,
+          "left": 886,
+          "w": 331,
+          "h": 326,
+          "text": ""
+        }
+      ]
+    },
+    {
+      "y": 12400,
+      "rows": [
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1r935df",
+          "t": "matrix(1, 0, 0, 1, 0, -80)",
+          "o": "1",
+          "top": -289,
+          "left": 585,
+          "w": 725,
+          "h": 160,
+          "text": "Into Reality"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-15ncv8s",
+          "t": "matrix(1, 0, 0, 1, 0, -72.5)",
+          "o": "1",
+          "top": -464,
+          "left": 141,
+          "w": 474,
+          "h": 145,
+          "text": "Visions"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-v781dk",
+          "t": "matrix(1, 0, 0, 1, -430.219, -72.5)",
+          "o": "1",
+          "top": -626,
+          "left": 290,
+          "w": 860,
+          "h": 145,
+          "text": "Transforming"
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1qmkdyf",
+          "t": "matrix(1, 0, 0, 1, 0, -110.391)",
+          "o": "1",
+          "top": -2637,
+          "left": 30,
+          "w": 331,
+          "h": 221,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1duwwdo",
+          "t": "matrix(1, 0, 0, 1, 0, -168.477)",
+          "o": "1",
+          "top": -2362,
+          "left": 848,
+          "w": 562,
+          "h": 337,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-1o8j082",
+          "t": "matrix(1, 0, 0, 1, -165.594, -203.945)",
+          "o": "1",
+          "top": -1881,
+          "left": 266,
+          "w": 331,
+          "h": 408,
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "name": null,
+          "cls": "framer-10izs1r",
+          "t": "matrix(1, 0, 0, 1, 0, -163.133)",
+          "o": "1",
+          "top": -1397,
+          "left": 886,
+          "w": 331,
+          "h": 326,
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

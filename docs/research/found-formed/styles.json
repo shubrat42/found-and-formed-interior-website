@@ -1,0 +1,246 @@
+{
+  "body": {
+    "text": "html body { background: var(--token-d15f573b-5187-44ff-8fc0-eaff0c8e4158, rgb(252, 242, 232)); }Get TemplateFOUNDFORMEDM",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 13358
+    },
+    "font": "sans-serif",
+    "size": "12px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)",
+    "bg": "rgb(252, 242, 232)",
+    "pad": "0px",
+    "margin": "0px",
+    "border": "0px none rgb(0, 0, 0)",
+    "radius": "0px",
+    "display": "block"
+  },
+  "headerLogo": {
+    "font": "sans-serif",
+    "size": "12px",
+    "color": "rgb(0, 0, 238)",
+    "ls": "normal"
+  },
+  "menu": [
+    {
+      "t": "Get Template",
+      "tag": "A",
+      "x": 1277,
+      "y": 792,
+      "size": "14px",
+      "weight": "500",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "FOUND",
+      "tag": "P",
+      "x": 30,
+      "y": 31,
+      "size": "21px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "FORMED",
+      "tag": "P",
+      "x": 137,
+      "y": 31,
+      "size": "21px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "MENU",
+      "tag": "P",
+      "x": 1322,
+      "y": -3,
+      "size": "21px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "CLOSE",
+      "tag": "P",
+      "x": 1318,
+      "y": 32,
+      "size": "21px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "About",
+      "tag": "H2",
+      "x": 30,
+      "y": 181,
+      "size": "64px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "Projects",
+      "tag": "H2",
+      "x": 30,
+      "y": 259,
+      "size": "64px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "News",
+      "tag": "H2",
+      "x": 30,
+      "y": 337,
+      "size": "64px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "Contact",
+      "tag": "H2",
+      "x": 30,
+      "y": 415,
+      "size": "64px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "Germany",
+      "tag": "P",
+      "x": 850,
+      "y": 180,
+      "size": "16px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "Leipziger Pl. 12, 10117",
+      "tag": "P",
+      "x": 850,
+      "y": 219,
+      "size": "13px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "Berlin, Germany",
+      "tag": "P",
+      "x": 850,
+      "y": 235,
+      "size": "13px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "1 (416) 903.8897",
+      "tag": "P",
+      "x": 850,
+      "y": 250,
+      "size": "13px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "Sweden",
+      "tag": "P",
+      "x": 1140,
+      "y": 180,
+      "size": "16px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "Leipziger Pl. 12, 10117",
+      "tag": "P",
+      "x": 1140,
+      "y": 219,
+      "size": "13px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "Berlin, Germany",
+      "tag": "P",
+      "x": 1140,
+      "y": 235,
+      "size": "13px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "1 (416) 903.8897",
+      "tag": "P",
+      "x": 1140,
+      "y": 250,
+      "size": "13px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "Subscribe to Our Newsletter",
+      "tag": "P",
+      "x": 850,
+      "y": 405,
+      "size": "16px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "All Rights Reserved ©2024 Found + Formed",
+      "tag": "P",
+      "x": 30,
+      "y": 854,
+      "size": "12px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "Template by VISUVIUM",
+      "tag": "P",
+      "x": 1286,
+      "y": 854,
+      "size": "12px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    },
+    {
+      "t": "Explore Our Vision",
+      "tag": "P",
+      "x": 1253,
+      "y": 851,
+      "size": "16px",
+      "weight": "300",
+      "color": "rgb(255, 255, 255)",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif"
+    }
+  ],
+  "colors": [
+    "rgb(0, 0, 0)",
+    "rgb(252, 242, 232)",
+    "rgb(110, 103, 95)"
+  ]
+}

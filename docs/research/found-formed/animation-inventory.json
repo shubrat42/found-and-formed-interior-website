@@ -1,0 +1,866 @@
+{
+  "animatedCount": 875,
+  "groups": [
+    {
+      "key": "(none) :: DIV :: FOUND FORMED MENU CLOSE About Projects News Contac",
+      "count": 1,
+      "sampleStyle": "opacity:0.001;transform:translateY(-100px)"
+    },
+    {
+      "key": "Left Container :: DIV :: About",
+      "count": 2,
+      "sampleStyle": "will-change:transform;opacity:0.001;transform:translateX(-350px)"
+    },
+    {
+      "key": "Left Container :: DIV :: Projects",
+      "count": 2,
+      "sampleStyle": "will-change:transform;opacity:0.001;transform:translateX(-350px)"
+    },
+    {
+      "key": "Left Container :: DIV :: News",
+      "count": 2,
+      "sampleStyle": "will-change:transform;opacity:0.001;transform:translateX(-350px)"
+    },
+    {
+      "key": "Left Container :: DIV :: Contact",
+      "count": 2,
+      "sampleStyle": "will-change:transform;opacity:0.001;transform:translateX(-350px)"
+    },
+    {
+      "key": "Living :: svg :: ",
+      "count": 2,
+      "sampleStyle": "outline:none;display:flex;flex-direction:column;justify-content:flex-start;opacity:0.001;flex-shrink:0;transform:translateY(-50%) translateY(210px)"
+    },
+    {
+      "key": "Plus Icon :: DIV :: ",
+      "count": 2,
+      "sampleStyle": "opacity:0.001;transform:translate(-50%, -50%) translateY(210px) rotate(-180deg)"
+    },
+    {
+      "key": "Function :: svg :: ",
+      "count": 2,
+      "sampleStyle": "outline:none;display:flex;flex-direction:column;justify-content:flex-start;opacity:0.001;flex-shrink:0;transform:translateY(-50%) translateY(210px)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: C",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: r",
+      "count": 7,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: a",
+      "count": 9,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: f",
+      "count": 4,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: t",
+      "count": 18,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: i",
+      "count": 10,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: n",
+      "count": 10,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: g",
+      "count": 4,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: e",
+      "count": 12,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: o",
+      "count": 9,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: s",
+      "count": 8,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: h",
+      "count": 7,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: b",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: l",
+      "count": 6,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: d",
+      "count": 7,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: y",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: ,",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: F",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: u",
+      "count": 7,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: +",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: m",
+      "count": 3,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: w",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: c",
+      "count": 3,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: SPAN :: .",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Text :: DIV :: Explore Our Vision",
+      "count": 1,
+      "sampleStyle": "opacity:0.001;transform:translateY(50px)"
+    },
+    {
+      "key": "Top Container :: SPAN :: A",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: b",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: o",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: u",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: t",
+      "count": 3,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: U",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: s",
+      "count": 5,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: W",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: h",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: e",
+      "count": 8,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: r",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: S",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: p",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: a",
+      "count": 4,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: c",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: B",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: ,",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: n",
+      "count": 3,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: d",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: D",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: i",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: g",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Top Container :: SPAN :: R",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: A",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: t",
+      "count": 18,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: F",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: o",
+      "count": 9,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: u",
+      "count": 8,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: n",
+      "count": 13,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: d",
+      "count": 10,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: +",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: r",
+      "count": 12,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: m",
+      "count": 4,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: e",
+      "count": 24,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: ,",
+      "count": 3,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: w",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: b",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: l",
+      "count": 7,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: i",
+      "count": 12,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: v",
+      "count": 3,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: h",
+      "count": 8,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: a",
+      "count": 24,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: y",
+      "count": 4,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: s",
+      "count": 11,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: p",
+      "count": 5,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: c",
+      "count": 7,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: .",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: W",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: f",
+      "count": 3,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: g",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text :: SPAN :: q",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Title :: SPAN :: W",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Title :: SPAN :: h",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Title :: SPAN :: a",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Title :: SPAN :: t",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Title :: SPAN :: e",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Title :: SPAN :: D",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Title :: SPAN :: o",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: F",
+      "count": 3,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: r",
+      "count": 12,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: o",
+      "count": 16,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: m",
+      "count": 6,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: i",
+      "count": 22,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: n",
+      "count": 17,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: t",
+      "count": 14,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: a",
+      "count": 16,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: l",
+      "count": 9,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: c",
+      "count": 15,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: e",
+      "count": 32,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: p",
+      "count": 4,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: f",
+      "count": 7,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: u",
+      "count": 8,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: h",
+      "count": 5,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: s",
+      "count": 18,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: ,",
+      "count": 5,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: d",
+      "count": 8,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: +",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: g",
+      "count": 4,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: v",
+      "count": 3,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: q",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: .",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: W",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: z",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: w",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: y",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Description :: SPAN :: b",
+      "count": 1,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Container :: SPAN :: Into",
+      "count": 3,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(200px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Container :: SPAN :: ",
+      "count": 6,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(200px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Bottom Container :: SPAN :: Reality",
+      "count": 3,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(200px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: R",
+      "count": 4,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: e",
+      "count": 16,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: a",
+      "count": 26,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: d",
+      "count": 8,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: y",
+      "count": 8,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: t",
+      "count": 22,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: o",
+      "count": 26,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: r",
+      "count": 16,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: n",
+      "count": 14,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: s",
+      "count": 10,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: f",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: m",
+      "count": 6,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: u",
+      "count": 10,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: p",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: c",
+      "count": 8,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: ?",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: h",
+      "count": 6,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: v",
+      "count": 4,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: i",
+      "count": 12,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: b",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: w",
+      "count": 6,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: k",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: l",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: F",
+      "count": 4,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: +",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: .",
+      "count": 2,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(10px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Middle Container :: SPAN :: Visions",
+      "count": 3,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(200px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    },
+    {
+      "key": "Text Containers :: SPAN :: Transforming",
+      "count": 3,
+      "sampleStyle": "display:inline-block;opacity:0.001;transform:translateX(0px) translateY(200px) scale(1) rotate(0deg) skewX(0deg) skewY(0deg)"
+    }
+  ],
+  "appear": [
+    {
+      "id": "5jawc1",
+      "name": null,
+      "text": "FOUND FORMED MENU CLOSE About Projects News Contact Germany ",
+      "style": "opacity:0.001;transform:translateY(-100px)"
+    },
+    {
+      "id": "1w1lrz1",
+      "name": null,
+      "text": "About",
+      "style": "will-change:transform;opacity:0.001;transform:translateX(-350px)"
+    },
+    {
+      "id": "1i2ek3z",
+      "name": null,
+      "text": "Projects",
+      "style": "will-change:transform;opacity:0.001;transform:translateX(-350px)"
+    },
+    {
+      "id": "dmayxr",
+      "name": null,
+      "text": "News",
+      "style": "will-change:transform;opacity:0.001;transform:translateX(-350px)"
+    },
+    {
+      "id": "1lvoxal",
+      "name": null,
+      "text": "Contact",
+      "style": "will-change:transform;opacity:0.001;transform:translateX(-350px)"
+    },
+    {
+      "id": "1w1lrz1",
+      "name": null,
+      "text": "About",
+      "style": "will-change:transform;opacity:0.001;transform:translateX(-350px)"
+    },
+    {
+      "id": "1i2ek3z",
+      "name": null,
+      "text": "Projects",
+      "style": "will-change:transform;opacity:0.001;transform:translateX(-350px)"
+    },
+    {
+      "id": "dmayxr",
+      "name": null,
+      "text": "News",
+      "style": "will-change:transform;opacity:0.001;transform:translateX(-350px)"
+    },
+    {
+      "id": "1lvoxal",
+      "name": null,
+      "text": "Contact",
+      "style": "will-change:transform;opacity:0.001;transform:translateX(-350px)"
+    },
+    {
+      "id": "zh9eyq",
+      "name": null,
+      "text": "",
+      "style": "outline:none;display:flex;flex-direction:column;justify-content:flex-start;opacity:0.001;flex-shrink:0;transform:translateY(-50%) translateY(210px)"
+    },
+    {
+      "id": "zh9eyq",
+      "name": null,
+      "text": "",
+      "style": "outline:none;display:flex;flex-direction:column;justify-content:flex-start;opacity:0.001;flex-shrink:0;transform:translateY(210px)"
+    },
+    {
+      "id": "ot43ob",
+      "name": "Plus Icon",
+      "text": "",
+      "style": "opacity:0.001;transform:translate(-50%, -50%) translateY(210px) rotate(-180deg)"
+    },
+    {
+      "id": "ot43ob",
+      "name": "Plus Icon",
+      "text": "",
+      "style": "opacity:0.001;transform:translateY(210px) rotate(-180deg)"
+    },
+    {
+      "id": "9vjkce",
+      "name": null,
+      "text": "",
+      "style": "outline:none;display:flex;flex-direction:column;justify-content:flex-start;opacity:0.001;flex-shrink:0;transform:translateY(-50%) translateY(210px)"
+    },
+    {
+      "id": "9vjkce",
+      "name": null,
+      "text": "",
+      "style": "outline:none;display:flex;flex-direction:column;justify-content:flex-start;opacity:0.001;flex-shrink:0;transform:translate(-50%, -50%) translateY(210px)"
+    },
+    {
+      "id": "wuzlyb",
+      "name": null,
+      "text": "Explore Our Vision",
+      "style": "opacity:0.001;transform:translateY(50px)"
+    },
+    {
+      "id": "7as5lt",
+      "name": null,
+      "text": "",
+      "style": "will-change:transform;opacity:1;transform:scale(1.2)"
+    },
+    {
+      "id": "7as5lt",
+      "name": null,
+      "text": "",
+      "style": "will-change:transform;opacity:1;transform:none"
+    }
+  ],
+  "transformCount": 1096
+}

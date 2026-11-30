@@ -1,0 +1,10 @@
+import { chromium } from "playwright";
+const b = await chromium.launch();
+const p = await (await b.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
+await p.goto("http://localhost:3000/", { waitUntil: "networkidle" });
+await p.addStyleTag({ content: "html{scroll-behavior:auto!important}" });
+await p.evaluate(() => window.scrollTo(0, 2400));
+await p.waitForTimeout(2500);
+const d = await p.evaluate(() => [...document.querySelectorAll("img")].filter(i => !i.complete || !i.naturalWidth).map(i => ({src:i.currentSrc.split("/").pop(), rect:i.getBoundingClientRect().toJSON(), parentDisplay:getComputedStyle(i.parentElement).display, closestHidden:i.closest(".hidden")!==null, loading:i.loading, w:i.width, h:i.height})));
+console.log(JSON.stringify(d,null,1));
+await b.close();

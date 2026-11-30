@@ -1,0 +1,754 @@
+{
+  "text": "F\n\nF\n\nMENU\n\nCLOSE\n\nAbout\nProjects\nNews\nContact\n\nGermany\n\nLeipziger Pl. 12, 10117 \n\nBerlin, Germany\n\n1 (416) 903.8897\n\nSweden\n\nLeipziger Pl. 12, 10117 \n\nBerlin, Germany\n\n1 (416) 903.8897\n\nSubscribe to Our Newsletter\n\nSubmit\n\nAll Rights Reserved ©2024 Found + Formed \n\nTemplate by VISUVIUM\n\nLIVING\nFUNCTION\n\nCrafting interiors that blend serenity and style, Found + Formed brings thoughtful design to life with a meticulous touch and a focus on the details that matter.\n\nExplore Our Vision\n\nAbout Us\n\nWhere Spaces Breathe, and \nDesign Resonates\n\nAt Found + Formed, we believe that every space should tell a story. \n\nWith a dedication to craftsmanship and a mindful approach to design, we create environments that are as practical as they are beautiful, and as enduring as they are unique\n\nMeet Our Team\n\nThrough Our Refined \nDesign Approach.\nA Collection of \nSpaces Transformed \n01\nSanur House\nIndustrial House In The Middle Of The Tropical Island\n02\nVilla Cavaleri\nLuxurious Retreat in the Middle of Winery Field\n03\nLake Estate\nA Tranquil Lakeside Escape\nWhat We Do\n\nFrom initial concept to final touches, Found + Formed offers a range of services designed to meet the unique needs of each client. \n\nWe specialize in residential interiors, commercial spaces, and custom furniture design, always with a focus on creating cohesive, livable spaces.\n\n01\n\nInterior Design\n\n02\n\nArchitecture\n\n03\n\nProject Management\n\n04\n\nFurniture Design\n\nNews\n\nView All\n\nStudio\n\n|\n\nApr 2, 2024\n\nMeet Anthoni: The Visionary Behind Found + Formed\n\nAward\n\n|\n\nJan 5, 2024\n\nFound + Formed Nominated as Top 3 Architecture Bureau in Germany\n\nNews\n\n|\n\nDec 23, 2023\n\nLatest Commercial Design by Found + Formed\nInto Reality\n\nGet In Touch\n\nVisions\nTransforming\nAbout\nProjects\nNews\nContact\n\nSubscribe to Our Newsletter\n\nSubmit\n\nFOUND + FORMED\n\nAll Rights Reserved ©2024 Found + Formed \n\nTemplate by VISUVIUM\n\nView Project\nView More\n   ",
+  "headings": [
+    {
+      "tag": "H2",
+      "text": "About",
+      "top": -68,
+      "left": 30,
+      "size": "48px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "57.6px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H2",
+      "text": "Projects",
+      "top": 10,
+      "left": 30,
+      "size": "48px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "57.6px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H2",
+      "text": "News",
+      "top": 88,
+      "left": 30,
+      "size": "48px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "57.6px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H2",
+      "text": "Contact",
+      "top": 166,
+      "left": 30,
+      "size": "48px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "57.6px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H5",
+      "text": "Submit",
+      "top": 417,
+      "left": 70,
+      "size": "16px",
+      "family": "Inter, \"Inter Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "19.2px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H1",
+      "text": "LIVING",
+      "top": 267,
+      "left": 88,
+      "size": "165px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "181.5px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H1",
+      "text": "FUNCTION",
+      "top": 501,
+      "left": 30,
+      "size": "165px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "181.5px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H2",
+      "text": "Where Spaces Breathe, and Design Resonates",
+      "top": 1023,
+      "left": 30,
+      "size": "48px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "57.6px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H5",
+      "text": "Through Our Refined Design Approach.",
+      "top": 2770,
+      "left": 350,
+      "size": "16px",
+      "family": "Inter, \"Inter Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "19.2px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H5",
+      "text": "A Collection of Spaces Transformed",
+      "top": 2702,
+      "left": -116,
+      "size": "16px",
+      "family": "Inter, \"Inter Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "19.2px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H1",
+      "text": "01",
+      "top": 4365,
+      "left": 30,
+      "size": "49px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "58.8px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H1",
+      "text": "Sanur House",
+      "top": 4674,
+      "left": 30,
+      "size": "49px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "58.8px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H5",
+      "text": "Industrial House In The Middle Of The Tropical Island",
+      "top": 4758,
+      "left": 30,
+      "size": "16px",
+      "family": "Inter, \"Inter Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "19.2px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H1",
+      "text": "02",
+      "top": 5209,
+      "left": 30,
+      "size": "49px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "58.8px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H1",
+      "text": "Villa Cavaleri",
+      "top": 5518,
+      "left": 30,
+      "size": "49px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "58.8px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H5",
+      "text": "Luxurious Retreat in the Middle of Winery Field",
+      "top": 5602,
+      "left": 30,
+      "size": "16px",
+      "family": "Inter, \"Inter Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "19.2px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H1",
+      "text": "03",
+      "top": 6053,
+      "left": 30,
+      "size": "49px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "58.8px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H1",
+      "text": "Lake Estate",
+      "top": 6362,
+      "left": 30,
+      "size": "49px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "58.8px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H5",
+      "text": "A Tranquil Lakeside Escape",
+      "top": 6446,
+      "left": 30,
+      "size": "16px",
+      "family": "Inter, \"Inter Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "19.2px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H1",
+      "text": "What We Do",
+      "top": 6657,
+      "left": 30,
+      "size": "49px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "58.8px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H4",
+      "text": "Interior Design",
+      "top": 6981,
+      "left": 54,
+      "size": "18px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "21.6px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H4",
+      "text": "Architecture",
+      "top": 7022,
+      "left": 54,
+      "size": "18px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "21.6px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H4",
+      "text": "Project Management",
+      "top": 7064,
+      "left": 54,
+      "size": "18px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "21.6px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H4",
+      "text": "Furniture Design",
+      "top": 7106,
+      "left": 54,
+      "size": "18px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "21.6px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H5",
+      "text": "Meet Anthoni: The Visionary Behind Found + Formed",
+      "top": 10164,
+      "left": 30,
+      "size": "16px",
+      "family": "Inter, \"Inter Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "19.2px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H5",
+      "text": "Found + Formed Nominated as Top 3 Architecture Bureau in Germany",
+      "top": 10807,
+      "left": 30,
+      "size": "16px",
+      "family": "Inter, \"Inter Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "19.2px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H5",
+      "text": "Latest Commercial Design by Found + Formed",
+      "top": 11285,
+      "left": 30,
+      "size": "16px",
+      "family": "Inter, \"Inter Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "19.2px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H4",
+      "text": "Into Reality",
+      "top": 11850,
+      "left": 20,
+      "size": "56px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "56px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H4",
+      "text": "Visions",
+      "top": 11771,
+      "left": 180,
+      "size": "56px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "56px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H4",
+      "text": "Transforming",
+      "top": 11691,
+      "left": 29,
+      "size": "56px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "56px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)"
+    },
+    {
+      "tag": "H2",
+      "text": "About",
+      "top": 13884,
+      "left": 30,
+      "size": "48px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "57.6px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H2",
+      "text": "Projects",
+      "top": 13952,
+      "left": 30,
+      "size": "48px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "57.6px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H2",
+      "text": "News",
+      "top": 14019,
+      "left": 30,
+      "size": "48px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "57.6px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H2",
+      "text": "Contact",
+      "top": 14087,
+      "left": 30,
+      "size": "48px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "57.6px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H5",
+      "text": "Submit",
+      "top": 14482,
+      "left": 70,
+      "size": "16px",
+      "family": "Inter, \"Inter Placeholder\", sans-serif",
+      "weight": "300",
+      "lineHeight": "19.2px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H6",
+      "text": "View Project",
+      "top": 12,
+      "left": -116,
+      "size": "12px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "400",
+      "lineHeight": "16.8px",
+      "letterSpacing": "-0.24px",
+      "color": "rgb(255, 255, 255)"
+    },
+    {
+      "tag": "H6",
+      "text": "View More",
+      "top": 12,
+      "left": -66,
+      "size": "12px",
+      "family": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "weight": "400",
+      "lineHeight": "16.8px",
+      "letterSpacing": "-0.24px",
+      "color": "rgb(255, 255, 255)"
+    }
+  ],
+  "links": [
+    {
+      "text": "F F",
+      "href": "https://foundformed.framer.website/",
+      "top": 30
+    },
+    {
+      "text": "About",
+      "href": "https://foundformed.framer.website/about",
+      "top": -78
+    },
+    {
+      "text": "Projects",
+      "href": "https://foundformed.framer.website/projects",
+      "top": 0
+    },
+    {
+      "text": "News",
+      "href": "https://foundformed.framer.website/news",
+      "top": 78
+    },
+    {
+      "text": "Contact",
+      "href": "https://foundformed.framer.website/contact",
+      "top": 156
+    },
+    {
+      "text": "Explore Our Vision",
+      "href": "",
+      "top": 795
+    },
+    {
+      "text": "Meet Our Team",
+      "href": "https://foundformed.framer.website/about",
+      "top": 1464
+    },
+    {
+      "text": "01 Sanur House Industrial House In The Middle Of The Tropical Island",
+      "href": "https://foundformed.framer.website/projects/sanur-house",
+      "top": 4055
+    },
+    {
+      "text": "02 Villa Cavaleri Luxurious Retreat in the Middle of Winery Field",
+      "href": "https://foundformed.framer.website/projects/villa-cavaleri",
+      "top": 4899
+    },
+    {
+      "text": "03 Lake Estate A Tranquil Lakeside Escape",
+      "href": "https://foundformed.framer.website/projects/lake-estate",
+      "top": 5743
+    },
+    {
+      "text": "View All",
+      "href": "https://foundformed.framer.website/news",
+      "top": 9548
+    },
+    {
+      "text": "Studio | Apr 2, 2024 Meet Anthoni: The Visionary Behind Found + Formed",
+      "href": "https://foundformed.framer.website/news/meet-anthoni-the-visionary-behind-found-formed",
+      "top": 9687
+    },
+    {
+      "text": "Award | Jan 5, 2024 Found + Formed Nominated as Top 3 Architecture Bureau in Germany",
+      "href": "https://foundformed.framer.website/news/top-3-architecture-bureau-in-germany",
+      "top": 10273
+    },
+    {
+      "text": "News | Dec 23, 2023 Latest Commercial Design by Found + Formed",
+      "href": "https://foundformed.framer.website/news/latest-commercial-design-by-found-formed",
+      "top": 10915
+    },
+    {
+      "text": "Get In Touch",
+      "href": "https://foundformed.framer.website/contact",
+      "top": 11940
+    },
+    {
+      "text": "About",
+      "href": "https://foundformed.framer.website/about",
+      "top": 13884
+    },
+    {
+      "text": "Projects",
+      "href": "https://foundformed.framer.website/projects",
+      "top": 13952
+    },
+    {
+      "text": "News",
+      "href": "https://foundformed.framer.website/news",
+      "top": 14019
+    },
+    {
+      "text": "Contact",
+      "href": "https://foundformed.framer.website/contact",
+      "top": 14087
+    },
+    {
+      "text": "",
+      "href": "https://www.framer.com/",
+      "top": 788
+    }
+  ],
+  "images": [
+    {
+      "src": "https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=512",
+      "alt": "",
+      "w": 390,
+      "h": 844,
+      "top": 0,
+      "left": 0
+    },
+    {
+      "src": "https://framerusercontent.com/images/ReJwRbXJwTFxetSzciMpxrBfK8A.jpeg?scale-down-to=512",
+      "alt": "",
+      "w": 330,
+      "h": 500,
+      "top": 1583,
+      "left": 30
+    },
+    {
+      "src": "https://framerusercontent.com/images/f2kdZ2VnYMzJohVsHO2VMhmqNE.jpeg?scale-down-to=512",
+      "alt": "",
+      "w": 253,
+      "h": 169,
+      "top": 2679,
+      "left": 61
+    },
+    {
+      "src": "https://framerusercontent.com/images/5o0R1uytbLqum3oZFhynbfelw5w.jpeg?scale-down-to=512",
+      "alt": "",
+      "w": 253,
+      "h": 169,
+      "top": 2674,
+      "left": 65
+    },
+    {
+      "src": "https://framerusercontent.com/images/C5wWU0Nj6lv1KokCS11q95R2U.jpeg?scale-down-to=512",
+      "alt": "",
+      "w": 253,
+      "h": 169,
+      "top": 2677,
+      "left": 58
+    },
+    {
+      "src": "https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=512",
+      "alt": "",
+      "w": 253,
+      "h": 169,
+      "top": 2682,
+      "left": 64
+    },
+    {
+      "src": "https://framerusercontent.com/images/pqX1CuSJYsP7oDqUxXpKvHgP4VY.jpeg?scale-down-to=512",
+      "alt": "",
+      "w": 253,
+      "h": 169,
+      "top": 2671,
+      "left": 59
+    },
+    {
+      "src": "https://framerusercontent.com/images/6pjIypyuTQFWu4YUfZUgCTztLTA.jpeg?scale-down-to=512",
+      "alt": "",
+      "w": 253,
+      "h": 169,
+      "top": 2672,
+      "left": 62
+    },
+    {
+      "src": "https://framerusercontent.com/images/f2kdZ2VnYMzJohVsHO2VMhmqNE.jpeg?scale-down-to=512",
+      "alt": "",
+      "w": 476,
+      "h": 1030,
+      "top": 3962,
+      "left": -43
+    },
+    {
+      "src": "https://framerusercontent.com/images/ztk37bNpQiL8L10UgVszhD7OSk.jpeg",
+      "alt": "",
+      "w": 476,
+      "h": 1030,
+      "top": 4806,
+      "left": -43
+    },
+    {
+      "src": "https://framerusercontent.com/images/qzYmXsT9I39dWLW2f0Z5Wcv1XYg.jpeg",
+      "alt": "",
+      "w": 476,
+      "h": 1030,
+      "top": 5650,
+      "left": -43
+    },
+    {
+      "src": "https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=512",
+      "alt": "",
+      "w": 330,
+      "h": 355,
+      "top": 7207,
+      "left": 30
+    },
+    {
+      "src": "https://framerusercontent.com/images/cQ96QBtlZ09DlcjnzP1nobpNH4.jpeg",
+      "alt": "",
+      "w": 330,
+      "h": 355,
+      "top": 7562,
+      "left": 30
+    },
+    {
+      "src": "https://framerusercontent.com/images/C5wWU0Nj6lv1KokCS11q95R2U.jpeg?scale-down-to=512",
+      "alt": "",
+      "w": 330,
+      "h": 355,
+      "top": 7917,
+      "left": 30
+    },
+    {
+      "src": "https://framerusercontent.com/images/Azi0qnhCSNl9F2DbbhcDdJ5PSU.jpeg",
+      "alt": "",
+      "w": 330,
+      "h": 355,
+      "top": 8272,
+      "left": 30
+    },
+    {
+      "src": "https://framerusercontent.com/images/76IaKs5JWcJKb3g9FTLbXakrkQ.jpeg?scale-down-to=1024",
+      "alt": "Meet Anthoni: The Visionary Behind Found + Formed",
+      "w": 330,
+      "h": 438,
+      "top": 9687,
+      "left": 30
+    },
+    {
+      "src": "https://framerusercontent.com/images/c7qpAUGpAVeH4OcIVA0bCOiQIV4.jpg?scale-down-to=1024",
+      "alt": "Found + Formed Nominated as Top 3 Architecture Bureau in Germany",
+      "w": 330,
+      "h": 495,
+      "top": 10273,
+      "left": 30
+    },
+    {
+      "src": "https://framerusercontent.com/images/IjUpvkvBshn9VuR2lXanbUgCQK4.jpeg?scale-down-to=512",
+      "alt": "Latest Commercial Design by Found + Formed",
+      "w": 330,
+      "h": 330,
+      "top": 10915,
+      "left": 30
+    },
+    {
+      "src": "https://framerusercontent.com/images/5o0R1uytbLqum3oZFhynbfelw5w.jpeg?scale-down-to=512",
+      "alt": "",
+      "w": 164,
+      "h": 109,
+      "top": 12122,
+      "left": 30
+    },
+    {
+      "src": "https://framerusercontent.com/images/C5wWU0Nj6lv1KokCS11q95R2U.jpeg?scale-down-to=512",
+      "alt": "",
+      "w": 215,
+      "h": 129,
+      "top": 12380,
+      "left": 148
+    },
+    {
+      "src": "https://framerusercontent.com/images/vhTOTtueDBCx9yxBY9UPdO5eF9c.jpeg?scale-down-to=512",
+      "alt": "",
+      "w": 133,
+      "h": 163,
+      "top": 12679,
+      "left": 66
+    },
+    {
+      "src": "https://framerusercontent.com/images/cQ96QBtlZ09DlcjnzP1nobpNH4.jpeg",
+      "alt": "",
+      "w": 140,
+      "h": 138,
+      "top": 12983,
+      "left": 183
+    }
+  ],
+  "sections": [
+    {
+      "tag": "DIV",
+      "cls": "",
+      "text": "F F MENU CLOSE About Projects News Contact Germany Leipziger Pl. 12, 10117 Berlin, Germany 1 (416) 9",
+      "top": 0,
+      "height": 14698,
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "cls": "",
+      "text": "",
+      "top": 768,
+      "height": 76,
+      "bg": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "bodyBg": "rgb(252, 242, 232)",
+  "fonts": [
+    "sans-serif",
+    "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+    "Newsreader, \"Newsreader Placeholder\", serif"
+  ],
+  "height": 14698
+}

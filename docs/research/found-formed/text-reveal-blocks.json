@@ -1,0 +1,67 @@
+[
+  {
+    "text": "Crafting interiors that blend serenity and style, Found + Formed brings thoughtful design to life with a meticulous touch and a focus on the details that matter.",
+    "top": 793,
+    "h": 77,
+    "width": 368,
+    "spans": 135,
+    "opacity": "1",
+    "visibleNow": 135,
+    "section": "Bottom Text",
+    "style": "--framer-text-color:var(--token-33ba3c7a-987e-406d-a797-88f1aba0d152, rgb(255, 255, 255))"
+  },
+  {
+    "text": "About Us",
+    "top": 1000,
+    "h": 29,
+    "width": 90,
+    "spans": 7,
+    "opacity": "1",
+    "visibleNow": 0,
+    "section": "Top Container",
+    "style": "--font-selector:R0Y7TmV3c3JlYWRlci1pdGFsaWM=;--framer-font-family:\"Newsreader\", \"Newsreader Placeholder\", serif;--framer-font-size:24px;--framer-font-style:italic;--framer-text-color:var(--token-02daf"
+  },
+  {
+    "text": "At Found + Formed, we believe that every space should tell a story.",
+    "top": 1501,
+    "h": 19,
+    "width": 556,
+    "spans": 55,
+    "opacity": "1",
+    "visibleNow": 0,
+    "section": "Text",
+    "style": "--framer-text-color:var(--token-02dafc74-671f-4682-a474-29396505970f, rgb(0, 0, 0))"
+  },
+  {
+    "text": "With a dedication to craftsmanship and a mindful approach to design, we create environments that are as practical as they are beautiful, and as enduring as they are unique",
+    "top": 1551,
+    "h": 58,
+    "width": 556,
+    "spans": 143,
+    "opacity": "1",
+    "visibleNow": 0,
+    "section": "Text",
+    "style": "--framer-text-color:var(--token-02dafc74-671f-4682-a474-29396505970f, rgb(0, 0, 0))"
+  },
+  {
+    "text": "From initial concept to final touches, Found + Formed offers a range of services designed to meet the unique needs of each client. We specialize in residential interiors, commercial spaces, and custom furniture design, always with a focus on creating cohesive, livable spaces.",
+    "top": 6619,
+    "h": 96,
+    "width": 676,
+    "spans": 234,
+    "opacity": "1",
+    "visibleNow": 0,
+    "section": "Description"
+  },
+  {
+    "text": "Ready to transform your space? Reach out to start a conversation about your vision and how we can make it a reality with Found + Formed.",
+    "top": 9199,
+    "h": 58,
+    "width": 366,
+    "spans": 111,
+    "opacity": "1",
+    "visibleNow": 0,
+    "section": "Middle Container",
+    "style": "--framer-text-color:var(--token-02dafc74-671f-4682-a474-29396505970f, rgb(0, 0, 0))"
+  }
+]

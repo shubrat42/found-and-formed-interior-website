@@ -1,0 +1,169 @@
+{
+  "title": "FoundFormed",
+  "description": "Welcome to FoundFormed",
+  "height": 3189,
+  "text": "Get Template\n\nFOUND\n\nFORMED\n\nMENU\n\nCLOSE\n\nAbout\nProjects\nNews\nContact\n\nGermany\n\nLeipziger Pl. 12, 10117 \n\nBerlin, Germany\n\n1 (416) 903.8897\n\nSweden\n\nLeipziger Pl. 12, 10117 \n\nBerlin, Germany\n\n1 (416) 903.8897\n\nSubscribe to Our Newsletter\n\nSubmit\n\nAll Rights Reserved ©2024 Found + Formed \n\nTemplate by VISUVIUM\n\nNews\n\nDive into our latest thoughts on design, industry trends, and behind-the-scenes looks at our projects. Follow along as we share our journey and the inspirations behind our work.\n\nStudio\n\n|\n\nApr 2, 2024\n\nMeet Anthoni: The Visionary Behind Found + Formed\n\nAward\n\n|\n\nJan 5, 2024\n\nFound + Formed Nominated as Top 3 Architecture Bureau in Germany\n\nNews\n\n|\n\nDec 23, 2023\n\nLatest Commercial Design by Found + Formed\n\nStudio\n\n|\n\nNov 10, 2023\n\nHow We Developed Our Work Culture\n\nAward\n\n|\n\nSep 9, 2023\n\nVilla 248 Nominated as Villa of the Year\nAbout\nProjects\nNews\nContact\n\nGermany\n\nLeipziger Pl. 12, 10117 \n\nBerlin, Germany\n\n1 (416) 903.8897\n\nSweden\n\nLeipziger Pl. 12, 10117 \n\nBerlin, Germany\n\n1 (416) 903.8897\n\nSubscribe to Our Newsletter\n\nSubmit\n\nFOUND + FORMED\n\nAll Rights Reserved ©2024 Found + Formed \n\nTemplate by VISUVIUM\n\nView Project\nView More",
+  "images": [
+    {
+      "src": "https://framerusercontent.com/images/76IaKs5JWcJKb3g9FTLbXakrkQ.jpeg?scale-down-to=2048",
+      "alt": "Meet Anthoni: The Visionary Behind Found + Formed",
+      "width": 1440,
+      "height": 1912
+    },
+    {
+      "src": "https://framerusercontent.com/images/c7qpAUGpAVeH4OcIVA0bCOiQIV4.jpg?scale-down-to=4096",
+      "alt": "Found + Formed Nominated as Top 3 Architecture Bureau in Germany",
+      "width": 1440,
+      "height": 2160
+    },
+    {
+      "src": "https://framerusercontent.com/images/IjUpvkvBshn9VuR2lXanbUgCQK4.jpeg?scale-down-to=2048",
+      "alt": "Latest Commercial Design by Found + Formed",
+      "width": 1440,
+      "height": 1440
+    },
+    {
+      "src": "https://framerusercontent.com/images/3T8vswzOiWNPxJn88d0s762Hzj8.jpg?scale-down-to=2048",
+      "alt": "How We Developed Our Work Culture",
+      "width": 1440,
+      "height": 986
+    },
+    {
+      "src": "https://framerusercontent.com/images/AiYrbO60VVnedMK5uD0iIfdFoW0.jpeg?scale-down-to=2048",
+      "alt": "Villa 248 Nominated as Villa of the Year",
+      "width": 1440,
+      "height": 807
+    }
+  ],
+  "links": [
+    {
+      "href": "https://buy.polar.sh/polar_cl_p5g2HA7V9drZXkHDP8jlwtNWmSdjgoDL4597y2Hu146",
+      "text": "Get Template"
+    },
+    {
+      "href": "./",
+      "text": "FOUNDFORMED"
+    },
+    {
+      "href": "./about",
+      "text": "About"
+    },
+    {
+      "href": "./projects",
+      "text": "Projects"
+    },
+    {
+      "href": "./news",
+      "text": "News"
+    },
+    {
+      "href": "./contact",
+      "text": "Contact"
+    },
+    {
+      "href": "./news/meet-anthoni-the-visionary-behind-found-formed",
+      "text": "Studio|Apr 2, 2024Meet Anthoni: The Visionary Behind Found + Formed"
+    },
+    {
+      "href": "./news/top-3-architecture-bureau-in-germany",
+      "text": "Award|Jan 5, 2024Found + Formed Nominated as Top 3 Architecture Bureau in German"
+    },
+    {
+      "href": "./news/latest-commercial-design-by-found-formed",
+      "text": "News|Dec 23, 2023Latest Commercial Design by Found + Formed"
+    },
+    {
+      "href": "./news/how-we-developed-our-work-culture",
+      "text": "Studio|Nov 10, 2023How We Developed Our Work Culture"
+    },
+    {
+      "href": "./news/villa-248-nominated-as-villa-of-the-year",
+      "text": "Award|Sep 9, 2023Villa 248 Nominated as Villa of the Year"
+    },
+    {
+      "href": "./about",
+      "text": "About"
+    },
+    {
+      "href": "./projects",
+      "text": "Projects"
+    },
+    {
+      "href": "./news",
+      "text": "News"
+    },
+    {
+      "href": "./contact",
+      "text": "Contact"
+    },
+    {
+      "href": "https://www.framer.com",
+      "text": ""
+    }
+  ],
+  "headings": [
+    {
+      "tag": "H2",
+      "text": "About",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "size": "64px",
+      "weight": "300"
+    },
+    {
+      "tag": "H2",
+      "text": "Projects",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "size": "64px",
+      "weight": "300"
+    },
+    {
+      "tag": "H2",
+      "text": "News",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "size": "64px",
+      "weight": "300"
+    },
+    {
+      "tag": "H2",
+      "text": "Contact",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "size": "64px",
+      "weight": "300"
+    },
+    {
+      "tag": "H2",
+      "text": "News",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "size": "64px",
+      "weight": "300"
+    },
+    {
+      "tag": "H2",
+      "text": "About",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "size": "64px",
+      "weight": "300"
+    },
+    {
+      "tag": "H2",
+      "text": "Projects",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "size": "64px",
+      "weight": "300"
+    },
+    {
+      "tag": "H2",
+      "text": "News",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "size": "64px",
+      "weight": "300"
+    },
+    {
+      "tag": "H2",
+      "text": "Contact",
+      "font": "\"DM Sans\", \"DM Sans Placeholder\", sans-serif",
+      "size": "64px",
+      "weight": "300"
+    }
+  ]
+}
